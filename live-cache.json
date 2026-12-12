@@ -1,113 +1,184 @@
 {
- "updated": "2026-12-11T13:32:34.260Z",
+ "updated": "2026-12-12T13:34:12.780Z",
  "trends": [
   {
-   "title": "유홍준",
-   "traffic": "100+",
+   "title": "기프트",
+   "traffic": "1000+",
    "items": [
     {
-     "t": "강유정, ‘김어준 방송 1억 후원금’ 비판에 “떳떳한 십시일반”",
-     "u": "https://www.khan.co.kr/article/202612111659001",
+     "t": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412",
+     "s": "머니투데이"
+    },
+    {
+     "t": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
+     "s": "조선일보"
+    },
+    {
+     "t": "김우빈 '이광수와 연기는 처음…섬세하고 현명한 사람'",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6384478",
+     "s": "뉴스1"
+    }
+   ]
+  },
+  {
+   "title": "로또",
+   "traffic": "2000+",
+   "items": [
+    {
+     "t": "로또 1등 당첨번호 ‘24, 33, 36, 39, 41, 43’///보너스 번호 ‘23’",
+     "u": "https://www.khan.co.kr/article/202612122048001",
      "s": "경향신문"
     },
     {
-     "t": "강유정 '교통위반 송구' 거듭 사과…'모두 제가 운전한 건 아냐'(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261211072052005",
+     "t": "1254회 로또 1등 20명…당첨금 각 14억7천만원(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261212046900002",
      "s": "연합뉴스"
     },
     {
-     "t": "스쿨존 4건 위반에 ‘박장범 아웃’ 외치던 강유정, 8건 걸리자 '다 제가 한 건 아니지만 송구'",
-     "u": "https://news.jtbc.co.kr/article/NB12332560",
+     "t": "로또 1등 '14.6억'씩 20명…판매점 한 곳서만 수동 1등 5건",
+     "u": "https://www.news1.kr/society/general-society/6384845",
+     "s": "뉴스1"
+    }
+   ]
+  },
+  {
+   "title": "cuaca besok",
+   "traffic": "200+",
+   "items": [
+    {
+     "t": "Peringatan Cuaca BMKG: Hujan Lebat Disertai Petir Mengancam Kabupaten Bone dan Kabupaten Wajo Malam Ini, Mulai Pukul 20.15 WIB",
+     "u": "https://databoks.katadata.co.id/lingkungan/statistik/a08c866abf899ca/peringatan-cuaca-bmkg-hujan-lebat-disertai-petir-mengancam-kabupaten-bone-dan-kabupaten-wajo-malam-ini-mulai-pukul-20-15-wib",
+     "s": "Databoks"
+    },
+    {
+     "t": "Warga Makassar Diminta Waspada, Siang",
+     "u": "https://lutimterkini.com/warga-makassar-diminta-waspada-siang-sore-12-desember-2026-diguyur-hujan-disertai-angin-kencang/",
+     "s": "Lutimterkini"
+    },
+    {
+     "t": "8 Daerah di Sulsel Waspada Hujan Lebat saat Nataru 2026",
+     "u": "https://sulsel.idntimes.com/news/sulawesi-selatan/8-daerah-di-sulsel-waspada-hujan-lebat-saat-nataru-2026-00-ghkwk-rt53bx",
+     "s": "IDN Times Sulsel"
+    }
+   ]
+  },
+  {
+   "title": "기온",
+   "traffic": "500+",
+   "items": [
+    {
+     "t": "비 온 뒤 기온 '뚝'…아침 최저 영하 5도 '쌀쌀'",
+     "u": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
+     "s": "머니투데이"
+    },
+    {
+     "t": "일요일 전국 흐리고 곳곳 비/눈///밤부터 강원 산지 많은 눈",
+     "u": "https://www.khan.co.kr/article/202612122141001",
+     "s": "경향신문"
+    },
+    {
+     "t": "주말 찬 바람에 종일 쌀쌀…내일 남부/제주 비",
+     "u": "https://www.yna.co.kr/view/MYH20261212004600038",
+     "s": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "title": "가능한 사랑",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "“‘기생충’보다 더 깊은 감동”///이창동의 ‘가능한 사랑’ BBC 올해 최고의 영화 26편에 선정",
+     "u": "https://www.khan.co.kr/article/202612121555001",
+     "s": "경향신문"
+    },
+    {
+     "t": "‘가능한 사랑’, BBC ‘올해 최고의 영화 26편’ 선정",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/12/MC6Q4QYQHBFDJBGKHIPEPYILIA/",
+     "s": "조선일보"
+    },
+    {
+     "t": "이창동 감독 ‘가능한 사랑’, BBC 올해의 영화 선정…한국 영화 존재감 재확인",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=851404",
+     "s": "제민일보"
+    }
+   ]
+  },
+  {
+   "title": "아시아나항공",
+   "traffic": "1000+",
+   "items": [
+    {
+     "t": "아시아나 상하이행 여객기서 탄 냄새…승객들 수시간 발 묶여",
+     "u": "https://www.ajunews.com/view/20261211214556843",
+     "s": "아주경제"
+    },
+    {
+     "t": "“굿바이 아시아나항공”…38년 만에 찍는 마침표, 통합 이후에는",
+     "u": "https://www.mk.co.kr/news/business/12232109",
+     "s": "매일경제"
+    },
+    {
+     "t": "'아시아나 이제 안녕'…38년 비행 마치고 16일 김포공항에 마지막 착륙",
+     "u": "https://news.jtbc.co.kr/video/NB12332051",
      "s": "JTBC"
     }
    ]
   },
   {
-   "title": "테라파워",
-   "traffic": "1000+",
-   "items": [
-    {
-     "t": "美, 두산에너빌 기자재 공급 ’테라파워 SMR 프로젝트’에 800만 달러 수수료 면제 By The Guru",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2207144",
-     "s": "Investing.com 한국어"
-    },
-    {
-     "t": "현대건설, 테라파워 나트륨 원전 '내년 초' 본계약 들어간다",
-     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=906401",
-     "s": "뉴스웍스"
-    },
-    {
-     "t": "SK 투자한 美 테라파워, 차세대 SMR 심사비 115억 면제받아",
-     "u": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11876",
-     "s": "리드경제"
-    }
-   ]
-  },
-  {
-   "title": "배그",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "PGC 2026 그랜드 파이널 진출팀 안내",
-     "u": "https://pubgesports.com/ko/news/11482",
-     "s": "pubgesports.com"
-    },
-    {
-     "t": "총상금 450만달러…크래프톤, 배틀그라운드 세계 최강자 가린다",
-     "u": "https://www.mt.co.kr/tech/2026/12/11/2026121111153584224",
-     "s": "머니투데이"
-    },
-    {
-     "t": "크래프톤, ‘펍지 유나이티드 2026’ 그랜드 파이널 개막",
-     "u": "https://www.koreadaily.com/article/20261210230527801",
-     "s": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "title": "이순채",
-   "traffic": "2000+",
-   "items": [
-    {
-     "t": "'뚝딱' 토스트 굽는데 '홀린 듯'‥'경이롭다' 감동의 이유",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872818_37004.html",
-     "s": "MBC 뉴스"
-    },
-    {
-     "t": "2586만뷰 찍은 ‘이삭 알바’ 영상…점주들 “재료 소진, 셔터 내렸다”",
-     "u": "https://www.hani.co.kr/arti/society/society_general/1291254.html",
-     "s": "한겨레"
-    },
-    {
-     "t": "'어려운 일을 쉽게 하면 고수'…4년 차 알바생이 만든 1,800만 뷰의 기적",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887008",
-     "s": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "title": "강호동",
-   "traffic": "500+",
-   "items": [
-    {
-     "t": "강호동 폭로 나왔다, “‘1박2일’ 때 이승기 유독 편애” (아형)",
-     "u": "https://sports.donga.com/ent/article/all/20261211/135183627/1",
-     "s": "스포츠동아"
-    },
-    {
-     "t": "이승기, 강호동과 여전히 가까웠다…이수근 '유독 편애해'",
-     "u": "https://mydaily.co.kr/page/view/2026121108463778816",
-     "s": "마이데일리"
-    },
-    {
-     "t": "강호동, '1박2일' 때 이승기만 술자리 회식 안 부른 이유..'유독 편애'",
-     "u": "https://www.koreadaily.com/article/20261210155806775",
-     "s": "미주중앙일보"
-    }
-   ]
+   "title": "대한민국 우주항공청",
+   "traffic": "200+",
+   "items": []
   }
  ],
  "ent": [
+  {
+   "t": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+   "u": "https://www.yna.co.kr/view/AKR20261212041000005",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+   "u": "https://www.yna.co.kr/view/AKR20261212038400005",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+   "u": "https://www.yna.co.kr/view/AKR20261212032100009",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "과거 바뀌고 조진웅 그대로 나왔다…10년 만에 돌아온 '시그널'",
+   "u": "https://www.yna.co.kr/view/AKR20261212024300005",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "'어벤져스: 둠스데이', 사전 예매 100만장 돌파…올해 최다",
+   "u": "https://www.yna.co.kr/view/AKR20261212020400005",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "캐머런 감독, 스카이댄스서 영화만든다…새 '터미네이터' 나올까",
+   "u": "https://www.yna.co.kr/view/AKR20261212017100075",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "신이자 인간인 무앗딥의 설득력 있는 최후…'듄: 파트 3'",
+   "u": "https://www.yna.co.kr/view/AKR20261211159400005",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "(50) 편견을 깨다…현대 아프리카 지성 아디치에",
+   "u": "https://www.yna.co.kr/view/AKR20261008000400079",
+   "s": "연합뉴스"
+  },
+  {
+   "t": "유엔연단 오른 TXT, 세계지도자들에 \"아이들 목소리 들어달라\"",
+   "u": "https://www.yna.co.kr/view/AKR20261212005000072",
+   "s": "연합뉴스"
+  },
   {
    "t": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
    "u": "https://www.yna.co.kr/view/AKR20261211172900017",
@@ -137,127 +208,82 @@
    "t": "유스피어, 기안84 기획 신곡 '사랑타령' 발표",
    "u": "https://www.yna.co.kr/view/AKR20261211100200005",
    "s": "연합뉴스"
-  },
-  {
-   "t": "YG플러스, '플러스'로 사명 변경 추진",
-   "u": "https://www.yna.co.kr/view/AKR20261211089400005",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "'가능한 사랑', 美시카고영화비평가협회 외국어 작품상 수상",
-   "u": "https://www.yna.co.kr/view/AKR20261211087200075",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "캣츠아이, 미국 구글 '트렌딩 뮤지션' 2년 연속 '톱10'",
-   "u": "https://www.yna.co.kr/view/AKR20261211079500005",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "크리스 헴스워스/에번스, '출발! 비디오 여행' 출연",
-   "u": "https://www.yna.co.kr/view/AKR20261211074900005",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "박상원, 우간다 초등학교 건립 지원…기업인들과 5억원 후원",
-   "u": "https://www.yna.co.kr/view/AKR20261211065100371",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "김건모, 15일 10년 만의 자작곡 '솔파미레도시라솔'",
-   "u": "https://www.yna.co.kr/view/AKR20261211059800005",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "배우 전광렬/방송인 노민, 남원시 홍보대사 위촉",
-   "u": "https://www.yna.co.kr/view/AKR20261211060000055",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "국내 유일 단관극장 '광주극장', 국가등록문화유산 등록",
-   "u": "https://www.yna.co.kr/view/AKR20261211059000054",
-   "s": "연합뉴스"
-  },
-  {
-   "t": "신민아/이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-   "u": "https://www.yna.co.kr/view/AKR20261211047100005",
-   "s": "연합뉴스"
   }
  ],
  "tech": [
   {
-   "t": "메타 뮤즈 출시 첫날 사용자 27만 명 몰려",
-   "u": "https://zdnet.co.kr/view/?no=20261211212619",
+   "t": "AI에게 어디까지 자율성을 허용할 것인가",
+   "u": "https://zdnet.co.kr/view/?no=20261212181028",
    "s": "ZDNet"
   },
   {
-   "t": "OPEC 국제개발기금, 4분기에 역대 최대 미화 18억 5000만 달러 규모 금융 지원 승인",
-   "u": "https://zdnet.co.kr/view/?no=20261211211003",
+   "t": "전환의 성패, 검증 체계가 가른다",
+   "u": "https://zdnet.co.kr/view/?no=20261212173826",
    "s": "ZDNet"
   },
   {
-   "t": "화웨이, 와이든 더 와우 글로벌 발표회에서 신제품 공개하며 스마트 경험 확대 나서",
-   "u": "https://zdnet.co.kr/view/?no=20261211201013",
+   "t": "한국정보보호학회, 이정현 숭실대 교수 새 회장 추인",
+   "u": "https://zdnet.co.kr/view/?no=20261212170015",
    "s": "ZDNet"
   },
   {
-   "t": "FP 마켓츠, FxScouts Forex Awards 2026 최우수 고객 지원 부문 수상",
-   "u": "https://zdnet.co.kr/view/?no=20261211201003",
+   "t": "한국정보처리학회, '2026 운당학술상 시상 및 송년회' 성료",
+   "u": "https://zdnet.co.kr/view/?no=20261212162701",
    "s": "ZDNet"
   },
   {
-   "t": "국토교통부",
-   "u": "https://zdnet.co.kr/view/?no=20261211194756",
+   "t": "윤지원 SDT 대표 \"대규모 인프라, 검증거쳐 단계별로 구축해야\"",
+   "u": "https://zdnet.co.kr/view/?no=20261212160444",
    "s": "ZDNet"
   },
   {
-   "t": "산업통상부",
-   "u": "https://zdnet.co.kr/view/?no=20261211194250",
+   "t": "'2026년 한국정보보호학회 송년회 및 제37차 정기총회'",
+   "u": "https://zdnet.co.kr/view/?no=20261212104328",
    "s": "ZDNet"
   },
   {
-   "t": "고준위 방사성 폐기물 처분위한 안전성 평가 데이터 웹DB로 공개",
-   "u": "https://zdnet.co.kr/view/?no=20261211191219",
+   "t": "권현준 우주청 차장, KAI 등과 \"사랑의 김장 나눔\"",
+   "u": "https://zdnet.co.kr/view/?no=20261212143415",
    "s": "ZDNet"
   },
   {
-   "t": "KISA, F5 AI/APM 취약점 2건 패치 권고",
-   "u": "https://zdnet.co.kr/view/?no=20261211131004",
+   "t": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+   "u": "https://zdnet.co.kr/view/?no=20261212141355",
    "s": "ZDNet"
   },
   {
-   "t": "HP \"AI 워크스테이션으로 하이브리드 AI 전략 강화\"",
-   "u": "https://zdnet.co.kr/view/?no=20261211174746",
+   "t": "기지국 끊겨도 위성으로 전환...LTE 음성통화 핸드오버 첫 시연",
+   "u": "https://zdnet.co.kr/view/?no=20261212112242",
    "s": "ZDNet"
   },
   {
-   "t": "중고생이 고른 주제, 직접 팩트체크했다",
-   "u": "https://zdnet.co.kr/view/?no=20261211175741",
+   "t": "넥슨 ‘마비노기 모바일’ 시즌3…\"콘텐츠 더 자주, 반복 파밍 부담은 낮게\"",
+   "u": "https://zdnet.co.kr/view/?no=20261212002955",
    "s": "ZDNet"
   },
   {
-   "t": "샘 알트먼 오픈AI CEO 여권 이미지 털렸다",
-   "u": "https://zdnet.co.kr/view/?no=20261211174416",
+   "t": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
+   "u": "https://zdnet.co.kr/view/?no=20261211150254",
    "s": "ZDNet"
   },
   {
-   "t": "엘리멘타 ‘실버 팰리스’, 글로벌 사전예약 3500만명 돌파",
-   "u": "https://zdnet.co.kr/view/?no=20261211174928",
+   "t": "아이폰 에어2가 마지막…초슬림 아이폰 단종설 솔솔",
+   "u": "https://zdnet.co.kr/view/?no=20261212073226",
    "s": "ZDNet"
   },
   {
-   "t": "장애인에 콘텐츠 접근성 확대…카카오엔터, '서울시장 표창' 등 수상",
-   "u": "https://zdnet.co.kr/view/?no=20261211143159",
+   "t": "데이터브릭스 \"토큰 맥싱보다 업무당 비용 따져야\"",
+   "u": "https://zdnet.co.kr/view/?no=20261211145354",
    "s": "ZDNet"
   },
   {
-   "t": "배달앱 알레르기 정보 누가 관리하나…플랫폼 3사 방식 제각각",
-   "u": "https://zdnet.co.kr/view/?no=20261211171222",
+   "t": "\"AI 경쟁력, 데이터센터 용량보다 운영이 좌우\"",
+   "u": "https://zdnet.co.kr/view/?no=20261212110241",
    "s": "ZDNet"
   },
   {
-   "t": "사이냅소프트, 공시 분석 AI에 재무 수치 검증 기능 추가",
-   "u": "https://zdnet.co.kr/view/?no=20261211173834",
+   "t": "송혜교/공유의 무대 뒤, 가부키 ‘국보’의 무대 위",
+   "u": "https://zdnet.co.kr/view/?no=20261211170814",
    "s": "ZDNet"
   }
  ],
