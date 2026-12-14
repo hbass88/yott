@@ -1,372 +1,319 @@
 {
- "updated": "2026-12-13T11:31:20.715Z",
+ "updated": "2026-12-14T12:18:04.188Z",
  "trends": [
   {
-   "title": "복면가왕",
-   "traffic": "200+",
-   "items": [
-    {
-     "t": "‘복면가왕 : 황금마스크’ 김범수 극찬한 고음 실력자 정체 누구?",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3780550",
-     "s": "국제뉴스"
-    },
-    {
-     "t": "'복면가왕', 장수 예능의 이유 있는 변신",
-     "u": "https://news.tf.co.kr/read/entertain/2400066.htm",
-     "s": "더팩트"
-    },
-    {
-     "t": "'복면가왕' 나빌레라 정체, 이사배",
-     "u": "https://enter.etoday.co.kr/news/view/306620",
-     "s": "비즈엔터"
-    }
-   ]
-  },
-  {
-   "title": "최재훈",
+   "title": "기예르모 에레디아",
    "traffic": "500+",
    "items": [
     {
-     "t": "양의지/김태군은 잔류…좁아진 FA 포수 시장, 박동원/최재훈의 거취는",
-     "u": "https://www.news1.kr/sports/baseball/6385017",
-     "s": "뉴스1"
+     "t": "에레디아, SSG 팬들에게 작별 인사...'여러분을 마음속에 간직하겠다'",
+     "u": "https://www.newspim.com/news/view/20261214000307",
+     "s": "뉴스핌"
     },
     {
-     "t": "'홍창기보다 더 받을 줄 알았는데…' 장타력 갖춘 주전 포수 박동원, 예상 밖 FA 한파에 짙어지는 아쉬움",
-     "u": "https://www.fnnews.com/news/202612131323411020",
+     "t": "'여러분 모두 마음속에 간직하겠다'… '타격왕/4년 연속 수비상' 에레디아, SSG/KBO 팬들에 눈물의 작별 인사",
+     "u": "https://www.fnnews.com/news/202612140954391863",
      "s": "파이낸셜뉴스"
     },
     {
-     "t": "KIA 타이거즈의 전상현입니다",
-     "u": "https://v.daum.net/v/xAHgIFpXQj",
-     "s": "Daum"
+     "t": "KBO 타격왕에 4년 연속 수비상 수상하고도 韓 떠나야 한다…'여러분 모두를 항상 마음 속에 간직하겠다'",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025194",
+     "s": "SPOTV NEWS"
     }
    ]
   },
   {
-   "title": "구조조정",
+   "title": "원자력 발전소",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "현대건설, 불가리아 대형원전 2기 ESC+ 계약 체결",
+     "u": "https://www.electimes.com/news/articleView.html?idxno=375994",
+     "s": "전기신문"
+    },
+    {
+     "t": "현대건설 불가리아 코즐로두이 원전, 터빈 공급사 선정까지 설계에 포함",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=851640",
+     "s": "제민일보"
+    },
+    {
+     "t": "현대건설 '20조 불가리아 원전 건설 성공해 유럽 입지 확대'",
+     "u": "https://www.fnnews.com/news/202612131846478394",
+     "s": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "title": "쿠바",
    "traffic": "200+",
    "items": [
     {
-     "t": "직장인 5명 중 1명 '회사서 희망퇴직/권고사직 추진 중'",
-     "u": "https://www.yna.co.kr/view/AKR20261213016100004",
-     "s": "연합뉴스"
+     "t": "'카스트로 망명하라'… 트럼프, 쿠바 정권교체 작전 카운트다운",
+     "u": "https://www.chosun.com/international/mideast-africa-latin/2026/12/14/ZRFVXWCABBCJBFFMY4VMZOPG6E/",
+     "s": "조선일보"
     },
     {
-     "t": "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
-     "u": "https://www.mk.co.kr/news/society/12232841",
-     "s": "매일경제"
+     "t": "베네수엘라 다음은 쿠바인가… 美 망명 압박에 쿠바 “침공 땐 피바다”",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3457148",
+     "s": "천지일보"
     },
     {
-     "t": "직장인 32.8% “1년 내 구조조정 가능성”…대기업/고임금층도 희망퇴직 체감 뚜렷",
-     "u": "https://www.kyeonggi.com/article/20261213580083",
-     "s": "경기일보"
+     "t": "“미, 쿠바 정권 교체 군사작전 준비”…트럼프 “차기 후보 찾았다”",
+     "u": "https://www.hani.co.kr/arti/international/america/1291898.html",
+     "s": "한겨레"
     }
    ]
   },
   {
-   "title": "디스코드 피닉스",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "Discord is ditching Electron for a new Rust",
-     "u": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-     "s": "Ars Technica"
-    },
-    {
-     "t": "Discord's Rebuilt Rust Client Enters Nitro Early Access on Desktop and Mobile",
-     "u": "https://www.techpowerup.com/355742/discords-rebuilt-rust-client-enters-nitro-early-access-on-desktop-and-mobile",
-     "s": "TechPowerUp"
-    },
-    {
-     "t": "Discord rebuilt using Rust to reduce impact on PC resources and gaming performance — early access program up to 10x less resource",
-     "u": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu",
-     "s": "Tom's Hardware"
-    }
-   ]
-  },
-  {
-   "title": "hd현대중공업",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "HD현대중, 미 방산 사이버보안 국내 조선업계 첫 인증",
-     "u": "https://stock.mk.co.kr/news/view/1216334",
-     "s": "매일경제 마켓"
-    },
-    {
-     "t": "HD현대重, 국내 조선사 최초 美 사이버보안 인증 'CMMC 레벨2' 획득",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01820406645678192",
-     "s": "마켓인"
-    },
-    {
-     "t": "HD현대중공업, 美 CMMC 레벨2 인증…함정 공급망 진입 기반 확보",
-     "u": "https://www.newspim.com/news/view/20261213000093",
-     "s": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "title": "밴쿠버 화이트캡스 fc 대 세인트루이스 시티 sc 순위",
-   "traffic": "10000+",
-   "items": [
-    {
-     "t": "정상빈 교체출전 세인트루이스, 밴쿠버에 0",
-     "u": "https://www.yna.co.kr/view/AKR20261213031200007",
-     "s": "연합뉴스"
-    },
-    {
-     "t": "‘정상빈 교체 출전’ 세인트루이스, 밴쿠버에 패하며 결승 진출 좌절",
-     "u": "https://www.mk.co.kr/news/sports/12232829",
-     "s": "매일경제"
-    },
-    {
-     "t": "'정상빈 교체' 세인트루이스, 밴쿠버에 패배하며 MLS컵 탈락",
-     "u": "https://www.newsis.com/view/NISX20261213_0003906783",
-     "s": "뉴시스"
-    }
-   ]
-  },
-  {
-   "title": "india vs sri lanka",
-   "traffic": "2000+",
-   "items": [
-    {
-     "t": "Ball by Ball Commentary & Live Score",
-     "u": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/ball-by-ball-commentary",
-     "s": "Cricinfo"
-    },
-    {
-     "t": "Ro",
-     "u": "https://www.sportscapemagazine.com/blog/ro-ko-fever-grabs-vizag-as-india-lock-horns-with-sri-lanka-in-1st-odi",
-     "s": "Sportscape Magazine"
-    },
-    {
-     "t": "Cricbuzz Live: Sri Lanka opt to bowl | Siraj & Shreyas miss out",
-     "u": "https://www.cricbuzz.com/cricket-videos/223537/cricbuzz-live-sri-lanka-opt-to-bowl-siraj-shreyas-miss-out",
-     "s": "Cricbuzz"
-    }
-   ]
-  },
-  {
-   "title": "케이크",
+   "title": "전기",
    "traffic": "500+",
    "items": [
     {
-     "t": "현대그린푸드 '베즐리 크리스마스 케이크 예약 매출 292% 증가'",
-     "u": "https://www.yna.co.kr/view/AKR20261213020200030",
-     "s": "연합뉴스"
+     "t": "산업/문화계 손잡고 전력 6.3GWh 아꼈다…서울 2만 가구 한 달 사용량",
+     "u": "https://www.electimes.com/news/articleView.html?idxno=376022",
+     "s": "전기신문"
     },
     {
-     "t": "베즐리, 크리스마스 케이크 예약 매출 급증…생산량 확대",
-     "u": "https://www.etnews.com/20261213000025",
-     "s": "전자신문"
+     "t": "2026 에너지 효율향상 경진대회…전국 문예회관 참여해 전력 42만kWh 절감",
+     "u": "https://www.munhwa.com/article/11638566",
+     "s": "문화일보"
     },
     {
-     "t": "현대그린푸드, 딸기/초콜릿 비주얼에 ‘베즐리 크리스마스 케이크’ 사전 예약 인기",
-     "u": "https://www.sedaily.com/article/20125962",
-     "s": "서울경제"
+     "t": "전기산업연합회, 효율향상 경진대회 시상… 115곳서 6.3GWh 절감",
+     "u": "https://www.energykorea.co.kr/news/articleView.html?idxno=67385",
+     "s": "에너지코리아뉴스"
     }
    ]
   },
   {
-   "title": "와퍼",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "“해장은 국밥”vs“버거가 낫다” 최자표 ‘해장 와퍼’…당신의 선택은",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01259526645678192&amp;mediaCodeNo=257",
-     "s": "이데일리"
-    },
-    {
-     "t": "“숙취엔 역시 버거가 최고지”…연말 해장 메뉴도 달라졌다",
-     "u": "https://www.mk.co.kr/news/business/12232103",
-     "s": "매일경제"
-    },
-    {
-     "t": "'해장국 말고 버거로 속 푼다'…최자가 만든 해장 와퍼",
-     "u": "https://www.hankyung.com/article/202612049152g",
-     "s": "한국경제"
-    }
-   ]
-  },
-  {
-   "title": "아르헨티나",
+   "title": "bias",
    "traffic": "200+",
    "items": [
     {
-     "t": "아르헨티나 교민 '42년 장사했지만, 이런 불경기는 처음'",
-     "u": "https://www.yna.co.kr/view/AKR20261213013300009",
-     "s": "연합뉴스"
+     "t": "Geode Spectrometer Tunes Bias To Identify Light Wavelengths",
+     "u": "https://quantumzeitgeist.com/ariel-university-geode-spectrometer-tunes-bias/",
+     "s": "Quantum Zeitgeist"
     },
     {
-     "t": "아르헨티나 빈곤율 43.4% 도달, 극빈율 6.8%에서 9.8%로 늘어나",
-     "u": "https://www.usjournal.kr/news/newsview.php?ncode=1065614878846973",
-     "s": "울산저널i"
+     "t": "Essays Link Reflective AI Course With Students’ Bias Awareness",
+     "u": "https://bioengineer.org/essays-link-reflective-ai-course-with-students-bias-awareness/",
+     "s": "Bioengineer.org"
     },
     {
-     "t": "아르헨 빈곤율 43%대로…농축산물 수출 역대 최대에도 민생 악화",
-     "u": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450230",
-     "s": "연합뉴스 한민족센터"
+     "t": "Boston Marathon bomber loses bid to overturn death sentence over juror bias By Reuters",
+     "u": "https://www.investing.com/news/world-news/boston-marathon-bomber-loses-bid-to-overturn-death-sentence-over-juror-bias-5084791",
+     "s": "Investing.com"
+    }
+   ]
+  },
+  {
+   "title": "주제 무리뉴",
+   "traffic": "200+",
+   "items": [
+    {
+     "t": "잉글렌드 케인, 발롱도르 이어 BBC 선정 올해의 스포츠인/남자축구선수 2관왕",
+     "u": "https://www.newspim.com/news/view/20261214001213",
+     "s": "뉴스핌"
+    },
+    {
+     "t": "'발롱도르' 케인, BBC 선정 올해의 스포츠인…男 축구선수 6번째",
+     "u": "https://www.news1.kr/sports/overseas-soccer/6386377",
+     "s": "뉴스1"
+    },
+    {
+     "t": "발롱도르 타더니… 해리 케인, 생애 첫 ‘BBC 스포츠인상’",
+     "u": "https://www.munhwa.com/article/11638470",
+     "s": "문화일보"
+    }
+   ]
+  },
+  {
+   "title": "icc cwc qualifiers playoff",
+   "traffic": "500+",
+   "items": [
+    {
+     "t": "ICC Cricket World Cup Qualifier Playoff 2026: Uganda vs Italy and UAE vs Kuwait – Match predictions",
+     "u": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-19th-20th-match-uganda-vs-italy-uae-vs-kuwait-15th-december-2026/114799.htm",
+     "s": "Cricket World"
+    },
+    {
+     "t": "ICC Cricket World Cup Qualifier Play",
+     "u": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap",
+     "s": "ICC"
+    },
+    {
+     "t": "Namibia leads as eight teams fight for four World Cup qualifying spots",
+     "u": "https://news.jkn.co.kr/editions/english/post/1165490",
+     "s": "재경일보"
     }
    ]
   }
  ],
  "ent": [
   {
-   "t": "하정우/차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-   "u": "https://www.yna.co.kr/view/AKR20261213040700005",
+   "t": "배성재/김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
+   "u": "https://www.yna.co.kr/view/AKR20261214174100005",
    "s": "연합뉴스"
   },
   {
-   "t": "장나라표 법정물 시즌2도 통했다…'굿파트너2' 15% 돌파",
-   "u": "https://www.yna.co.kr/view/AKR20261213019600005",
+   "t": "뉴이스트 출신 김종현, 전 에이프릴 멤버 이현주와 교제",
+   "u": "https://www.yna.co.kr/view/AKR20261214172800005",
    "s": "연합뉴스"
   },
   {
-   "t": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-   "u": "https://www.yna.co.kr/view/AKR20261212041000005",
+   "t": "킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
+   "u": "https://www.yna.co.kr/view/AKR20261214155700005",
    "s": "연합뉴스"
   },
   {
-   "t": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-   "u": "https://www.yna.co.kr/view/AKR20261212038400005",
+   "t": "BTS 지민 '셋 미 프리 Pt.2', 스포티파이 5억 스트리밍",
+   "u": "https://www.yna.co.kr/view/AKR20261214151900005",
    "s": "연합뉴스"
   },
   {
-   "t": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
-   "u": "https://www.yna.co.kr/view/AKR20261212032100009",
+   "t": "경기도의회, 가수 박지헌/아나운서 김준호 등 홍보대사 위촉",
+   "u": "https://www.yna.co.kr/view/AKR20261214146200061",
    "s": "연합뉴스"
   },
   {
-   "t": "과거 바뀌고 조진웅 그대로 나왔다…10년 만에 돌아온 '시그널'",
-   "u": "https://www.yna.co.kr/view/AKR20261212024300005",
+   "t": "KBS국악관현악단 송년 콘서트 16일 원주 치악예술관서",
+   "u": "https://www.yna.co.kr/view/AKR20261214136600062",
    "s": "연합뉴스"
   },
   {
-   "t": "'어벤져스: 둠스데이', 사전 예매 100만장 돌파…올해 최다",
-   "u": "https://www.yna.co.kr/view/AKR20261212020400005",
+   "t": "방글라데시 아동 교육지원 캠페인 '친구따라…' 1천만뷰 돌파",
+   "u": "https://www.yna.co.kr/view/AKR20261214130100371",
    "s": "연합뉴스"
   },
   {
-   "t": "캐머런 감독, 스카이댄스서 영화만든다…새 '터미네이터' 나올까",
-   "u": "https://www.yna.co.kr/view/AKR20261212017100075",
+   "t": "코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
+   "u": "https://www.yna.co.kr/view/AKR20261214109000005",
    "s": "연합뉴스"
   },
   {
-   "t": "신이자 인간인 무앗딥의 설득력 있는 최후…'듄: 파트 3'",
-   "u": "https://www.yna.co.kr/view/AKR20261211159400005",
+   "t": "미스터트롯4 \"임영웅/안성훈/김용빈 이을 육각형 인재 찾는다\"",
+   "u": "https://www.yna.co.kr/view/AKR20261214091400005",
    "s": "연합뉴스"
   },
   {
-   "t": "(50) 편견을 깨다…현대 아프리카 지성 아디치에",
-   "u": "https://www.yna.co.kr/view/AKR20261008000400079",
+   "t": "경기도, 방송인 김미화/배우 김민 등 홍보대사 위촉",
+   "u": "https://www.yna.co.kr/view/AKR20261214091600061",
    "s": "연합뉴스"
   },
   {
-   "t": "유엔연단 오른 TXT, 세계지도자들에 \"아이들 목소리 들어달라\"",
-   "u": "https://www.yna.co.kr/view/AKR20261212005000072",
+   "t": "한국계 미국인 영화인 단체, 이창동/신민아/이성진 시상",
+   "u": "https://www.yna.co.kr/view/AKR20261214090900075",
    "s": "연합뉴스"
   },
   {
-   "t": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
-   "u": "https://www.yna.co.kr/view/AKR20261211172900017",
+   "t": "공군 다큐 '블랙이글스:BECOMING', 17일 tvN 방영",
+   "u": "https://www.yna.co.kr/view/AKR20261214078500504",
    "s": "연합뉴스"
   },
   {
-   "t": "日 보이그룹 오디션 서울서 개최…산다라박/강남 심사",
-   "u": "https://www.yna.co.kr/view/AKR20261211156400005",
+   "t": "초소형 이어폰 팔고 AI 연동까지…시험 부정행위 정보 17건 차단",
+   "u": "https://www.yna.co.kr/view/AKR20261214074200017",
    "s": "연합뉴스"
   },
   {
-   "t": "우즈 '드라우닝', 2년 연속 노래방 애창곡 1위 등극",
-   "u": "https://www.yna.co.kr/view/AKR20261211153500005",
+   "t": "웨이션브이, 中 상하이 최대 공연장 3년 연속 입성",
+   "u": "https://www.yna.co.kr/view/AKR20261214073000005",
    "s": "연합뉴스"
   },
   {
-   "t": "김유정, 독립운동 교육/후손 지원에 1억원 기부",
-   "u": "https://www.yna.co.kr/view/AKR20261211117500005",
+   "t": "이재욱, 군복무 중 어깨 다쳐 수술…\"재활치료 받으며 복무\"",
+   "u": "https://www.yna.co.kr/view/AKR20261214068000005",
    "s": "연합뉴스"
   }
  ],
  "tech": [
   {
-   "t": "2026년 에이전트 코딩 결산과 2027년 과제",
-   "u": "https://zdnet.co.kr/view/?no=20261213191815",
+   "t": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+   "u": "https://zdnet.co.kr/view/?no=20261214192935",
    "s": "ZDNet"
   },
   {
-   "t": "펄어비스, '검은사막 모바일' 15일 신규 클래스 '에이전트' 추가",
-   "u": "https://zdnet.co.kr/view/?no=20261213154025",
+   "t": "최수연 \"세제 혜택\"/정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+   "u": "https://zdnet.co.kr/view/?no=20261214184417",
    "s": "ZDNet"
   },
   {
-   "t": "UNIST \"3개월간 지역자율 R&D 시범사업…131억 투입\"",
-   "u": "https://zdnet.co.kr/view/?no=20261213170637",
+   "t": "체크포인트, 가트너 매직쿼드런트 이메일 보안 3년 연속 리더 선정",
+   "u": "https://zdnet.co.kr/view/?no=20261214183614",
    "s": "ZDNet"
   },
   {
-   "t": "한컴그룹 청리움, 가평 이웃에 김장김치 1500kg 나눈다",
-   "u": "https://zdnet.co.kr/view/?no=20261213165754",
+   "t": "넥슨 'FC 온라인', 글로벌 대회 'FC 프로 올스타' 한국 대표 3인 출전",
+   "u": "https://zdnet.co.kr/view/?no=20261214171106",
    "s": "ZDNet"
   },
   {
-   "t": "위암 속 헬리코박터가 면역항암제 효과 '훼방'",
-   "u": "https://zdnet.co.kr/view/?no=20261213160641",
+   "t": "정신아 카카오 \"사업자 노력, 성과로 이어지도록 진정한 동반자 될 것\"",
+   "u": "https://zdnet.co.kr/view/?no=20261214182538",
    "s": "ZDNet"
   },
   {
-   "t": "현대차 넥쏘, 수소 한 번 충전에 1469㎞…기네스 신기록",
-   "u": "https://zdnet.co.kr/view/?no=20261213155043",
+   "t": "스마일게이트 '이클립스', 서비스 100일 기념 이용자와 김장 봉사",
+   "u": "https://zdnet.co.kr/view/?no=20261214170945",
    "s": "ZDNet"
   },
   {
-   "t": "현대차/기아 '셔클'로 무인택시 부른다…15일 상암서 운행",
-   "u": "https://zdnet.co.kr/view/?no=20261213154752",
+   "t": "씨메스로보틱스, 내년 피킹 중심 물류 다크 팩토리 솔루션 출시",
+   "u": "https://zdnet.co.kr/view/?no=20261214164320",
    "s": "ZDNet"
   },
   {
-   "t": "전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
-   "u": "https://zdnet.co.kr/view/?no=20261213154751",
+   "t": "게임위, 시니어 게임 교육과 노인 일자리 연계 추진",
+   "u": "https://zdnet.co.kr/view/?no=20261214170657",
    "s": "ZDNet"
   },
   {
-   "t": "이병선 위원 \"지역 자율 R&D, 기업투자/ 사업화 중심으로\"",
-   "u": "https://zdnet.co.kr/view/?no=20261213154238",
+   "t": "지니언스, 임원 인사...김규석 전무 승진 솔루션사업 총괄",
+   "u": "https://zdnet.co.kr/view/?no=20261214181246",
    "s": "ZDNet"
   },
   {
-   "t": "할머니 레시피대로 만들었는데…美식품업체 원가절감 꼼수",
-   "u": "https://zdnet.co.kr/view/?no=20261213114257",
+   "t": "젠지/T1/바렐 출격…라이엇게임즈, 내년 1월 방콕서 'VCT 퍼시픽 킥오프' 개최",
+   "u": "https://zdnet.co.kr/view/?no=20261214170405",
    "s": "ZDNet"
   },
   {
-   "t": "일주일간 이어진 사이버 공격에…울워스 일부 매장 매대 ‘텅텅’",
-   "u": "https://zdnet.co.kr/view/?no=20261213110815",
+   "t": "호요버스 '붕괴: 스타레일', '젠레스존제로'와 협업",
+   "u": "https://zdnet.co.kr/view/?no=20261214170046",
    "s": "ZDNet"
   },
   {
-   "t": "中, GM 등 미국차 기업 불러 항의…美 중국차 판매 금지 반발",
-   "u": "https://zdnet.co.kr/view/?no=20261213104807",
+   "t": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
+   "u": "https://zdnet.co.kr/view/?no=20261214162400",
    "s": "ZDNet"
   },
   {
-   "t": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
-   "u": "https://zdnet.co.kr/view/?no=20261213101641",
+   "t": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
+   "u": "https://zdnet.co.kr/view/?no=20261214174542",
    "s": "ZDNet"
   },
   {
-   "t": "LG디스플레이, CES서 로봇 얼굴 디스플레이 전시...\"표정 변화 섬세\"",
-   "u": "https://zdnet.co.kr/view/?no=20261213110630",
+   "t": "솔리데오, 성평등가족부 가족친화기업 인증 획득",
+   "u": "https://zdnet.co.kr/view/?no=20261214175048",
    "s": "ZDNet"
   },
   {
-   "t": "직업계고서 AI 에이전트/클라우드 배운다…KOSA, 교과개편 지원",
-   "u": "https://zdnet.co.kr/view/?no=20261213112319",
+   "t": "라이엇게임즈 '전략적팀전투', 2027년 콘텐츠 로드맵 공개",
+   "u": "https://zdnet.co.kr/view/?no=20261214165802",
    "s": "ZDNet"
   }
  ],
  "memeNews": [
+  {
+   "t": "요즘 피드를 점령한 로블록스 애니메이션! 인기 포맷부터 브랜드 활용까지 총정리",
+   "u": "https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ed%94%bc%eb%93%9c%eb%a5%bc-%ec%a0%90%eb%a0%b9%ed%95%9c-%eb%a1%9c%eb%b8%94%eb%a1%9d%ec%8a%a4-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ec%85%98-%ec%9d%b8%ea%b8%b0-%ed%8f%ac%eb%a7%b7/",
+   "s": "고구마팜"
+  },
+  {
+   "t": "오늘의 뉴스클리핑과 AI 트렌드",
+   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-ai-%ed%8a%b8%eb%a0%8c%eb%93%9c-66/",
+   "s": "고구마팜"
+  },
   {
    "t": "혼자 보기 아까운 유튜브 브이로그 채널, Z세대에게 바로 물어봤어요!",
    "u": "https://gogumafarm.kr/%ed%98%bc%ec%9e%90-%eb%b3%b4%ea%b8%b0-%ec%95%84%ea%b9%8c%ec%9a%b4-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%eb%b8%8c%ec%9d%b4%eb%a1%9c%ea%b7%b8-%ec%b1%84%eb%84%90-z%ec%84%b8%eb%8c%80%ec%97%90%ea%b2%8c-%eb%b0%94/",
@@ -395,16 +342,6 @@
   {
    "t": "오늘의 뉴스클리핑과 AI 트렌드",
    "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-ai-%ed%8a%b8%eb%a0%8c%eb%93%9c-65/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "시간 순삭 주의! 브랜드에 영감을 줄 디지털 인터랙티브 콘텐츠 20",
-   "u": "https://gogumafarm.kr/%ec%8b%9c%ea%b0%84-%ec%88%9c%ec%82%ad-%ec%a3%bc%ec%9d%98-%eb%b8%8c%eb%9e%9c%eb%93%9c%ec%97%90-%ec%98%81%ea%b0%90%ec%9d%84-%ec%a4%84-%eb%94%94%ec%a7%80%ed%84%b8-%ec%9d%b8%ed%84%b0%eb%9e%99%ed%8b%b0/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "오늘의 뉴스클리핑과 커머스 트렌드",
-   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%bb%a4%eb%a8%b8%ec%8a%a4-%ed%8a%b8%eb%a0%8c%eb%93%9c-171/",
    "s": "고구마팜"
   }
  ]
