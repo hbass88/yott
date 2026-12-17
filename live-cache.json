@@ -1,332 +1,265 @@
 {
- "updated": "2026-12-16T10:56:06.487Z",
+ "updated": "2026-12-17T04:33:10.854Z",
  "trends": [
   {
-   "title": "신현송",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
-     "u": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-     "s": "동아일보"
-    },
-    {
-     "t": "신현송 '한국은행, 행정기관 아냐'‥지방이전 반대",
-     "u": "https://imnews.imbc.com/replay/2026/nw1700/article/10001062_36981.html",
-     "s": "MBC 뉴스"
-    },
-    {
-     "t": "한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
-     "u": "https://www.joongang.co.kr/article/25488108",
-     "s": "중앙일보"
-    }
-   ]
-  },
-  {
-   "title": "부산 kcc 대 안양 정관장",
-   "traffic": "1000+",
-   "items": [
-    {
-     "t": "‘2연패’ KCC vs ‘선두’ 정관장⋯허훈 앞세워 설욕 도전",
-     "u": "https://www.etoday.co.kr/news/view/2661424",
-     "s": "이투데이"
-    },
-    {
-     "t": "16일 KBL 부산 KCC",
-     "u": "https://www.newspim.com/news/view/20261215001023",
-     "s": "뉴스핌"
-    },
-    {
-     "t": "부산 KCC 허훈, 6시즌 만에 라운드 MVP",
-     "u": "https://mobile.busan.com/view/bstoday/view.php?code=2026121423014923674",
-     "s": "부산일보"
-    }
-   ]
-  },
-  {
-   "title": "배구",
-   "traffic": "2000+",
-   "items": [
-    {
-     "t": "현대캐피탈, 올해도 천안 배구 꿈나무에 2200만 원",
-     "u": "https://www.donga.com/news/Sports/article/all/20261215/135207017/1",
-     "s": "동아일보"
-    },
-    {
-     "t": "남자배구 현대캐피탈, 천안 유소년 배구 발전기금 2200만원 전달",
-     "u": "https://www.newsis.com/view/NISX20261215_0003910372",
-     "s": "뉴시스"
-    },
-    {
-     "t": "‘21년 연속’ 현대캐피탈, 천안 6개 학교 배구부에 2200만 원 지원 “보다 나은 환경에서 성장하길”",
-     "u": "https://www.chosun.com/sports/volleyball/2026/12/15/MQ2DKMRRGIYDAZTCHE2TMMJUGI/",
-     "s": "조선일보"
-    }
-   ]
-  },
-  {
-   "title": "persija jakarta vs madura united",
-   "traffic": "200+",
-   "items": []
-  },
-  {
-   "title": "강백호",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "'노시환 삼진 너무 많아' 강정호 냉정 진단…'김혜성 송성문도 힘들어 해, 미리 준비해야'",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025242",
-     "s": "SPOTV NEWS"
-    },
-    {
-     "t": "해외 진출의 문, 계약서가 열어도 되나",
-     "u": "https://siri.or.kr/post.html?id=27754",
-     "s": "스포츠미디어 시리"
-    },
-    {
-     "t": "'시환이 ML 응원했는데…한편으로는 든든' 한화 중심타선 끄떡없다, 2년 차 케미 어떨까",
-     "u": "https://www.mt.co.kr/sports/2026/12/16/202612160858778875O",
-     "s": "머니투데이"
-    }
-   ]
-  },
-  {
-   "title": "밍크고래",
-   "traffic": "200+",
-   "items": [
-    {
-     "t": "‘진품 상아’ 도장과 증빙 없는 고래고기… 멸종위기종이 팔리는 법",
-     "u": "https://edata.ekn.kr/article/view/ekn202612100011",
-     "s": "기후에너지데이터뱅크"
-    },
-    {
-     "t": "‘바다의 로또’ 7.5m 초대형 밍크고래, 인천 앞바다서 잡혀…1억1천만원에 위판",
-     "u": "https://www.kyeonggi.com/article/20261216580288",
-     "s": "경기일보"
-    },
-    {
-     "t": "포항서 7.5m 밍크고래 1.1억에 위판…인천 바다서 혼획",
-     "u": "https://www.donga.com/news/Society/article/all/20261216/135211299/1",
-     "s": "동아일보"
-    }
-   ]
-  },
-  {
-   "title": "외국인",
+   "title": "lg그룹",
    "traffic": "500+",
    "items": [
     {
-     "t": "김천시/성주군, 경북 외국인정책 평가 최우수",
-     "u": "https://www.imaeil.com/page/view/2026121614523255519",
-     "s": "매일신문"
+     "t": "NVIDIA, 한국 대표 3개 컨소시엄과 협력해 전 국민 AI 서비스 ‘모두의 AI’ 혁신 가속",
+     "u": "https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference/",
+     "s": "NVIDIA"
     },
     {
-     "t": "경산시, 연말 시상식 싹쓸이…행정/복지/환경 분야 연말 성과 잇따라",
-     "u": "https://www.kukinews.com/article/view/kuk202612160212",
-     "s": "쿠키뉴스"
+     "t": "2500억 투입하는 ‘모두의 AI’… 출시 첫날부터 피클과 연동 모색",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/17/B4XUGSHFHFBGTKLO2RPZEBSXLA/",
+     "s": "조선일보"
     },
     {
-     "t": "경산시, 외국인정책 우수시군 평가 장려상 수상",
-     "u": "https://m.joongdo.co.kr/view.php?key=20261216010005795",
-     "s": "중도일보"
+     "t": "‘AI 비서’ 시장을 잡아라…“모두의 AI에 피클 연동 검토”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8740774",
+     "s": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "title": "신진서",
+   "traffic": "1000+",
+   "items": [
+    {
+     "t": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
+     "u": "https://www.hankookilbo.com/news/article/A2026121404310005163",
+     "s": "한국일보"
+    },
+    {
+     "t": "15년 만에 명인전 2연패한 신진서, 통산 5회 우승에 도전",
+     "u": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&amp;num=533030",
+     "s": "사이버오로"
+    },
+    {
+     "t": "‘명인전 2연패’ 신진서 시상식…“내년에도 기록 도전 이어가겠다”",
+     "u": "https://www.hani.co.kr/arti/sports/baduk/1291940.html",
+     "s": "한겨레"
+    }
+   ]
+  },
+  {
+   "title": "듄: 파트 3",
+   "traffic": "2000+",
+   "items": [
+    {
+     "t": "“멀티버스는 역병”///길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
+     "u": "https://www.khan.co.kr/article/202612170600091",
+     "s": "경향신문"
+    },
+    {
+     "t": "'듄스데이' 개막…연말 겨냥 수작들도 개봉",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897578",
+     "s": "SBS 뉴스"
+    },
+    {
+     "t": "'듄스데이'에 극장 들썩...'평일인데 주말 같네'",
+     "u": "https://www.ytn.co.kr/_cs/_ln_0106_202612170326550753_005.html",
+     "s": "YTN"
+    }
+   ]
+  },
+  {
+   "title": "산타",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "“엄마, 산타 없는 거 다 알아”…친구들이 다 알려준다, 언제?",
+     "u": "https://www.kyeonggi.com/article/20261217580032",
+     "s": "경기일보"
+    },
+    {
+     "t": "학부모 10명 중 7명 '산타클로스 비밀 해제는 초등 3학년'",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261217091722GRs",
+     "s": "연합뉴스TV"
+    },
+    {
+     "t": "“산타 없다, 초등3 되면 다 안다…그래도 성탄 선물은 초등6까지 유효”",
+     "u": "https://www.donga.com/news/Society/article/all/20261217/135216794/1",
+     "s": "동아일보"
+    }
+   ]
+  },
+  {
+   "title": "유엔 결의",
+   "traffic": "200+",
+   "items": [
+    {
+     "t": "유엔은 팔레스타인의 민족 자결권을 지지하는 결의안을 채택했다.",
+     "u": "https://www.vietnam.vn/ko/lien-hop-quoc-thong-qua-nghi-quyet-ung-ho-quyen-tu-quyet-cua-nguoi-palestine",
+     "s": "Vietnam.vn"
+    },
+    {
+     "t": "무스타파 총리는 팔레스타인이 가자에서 의무를 수행할 권한을 부여받아야 한다고 강조했다.",
+     "u": "https://voi.id/kr/berita/606402",
+     "s": "VOI.ID"
+    },
+    {
+     "t": "하마스 종말의 시작인가? 팔레스타인 분석가, 가자지구의 새로운 미래 전망",
+     "u": "https://allisraelnews.com/kr/is-this-the-beginning-of-the-end-for-hamas-palestinian-analyst-envisions-a-new-future-for-gaza",
+     "s": "All Israel News"
     }
    ]
   }
  ],
  "ent": [
   {
-   "t": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
-   "u": "https://www.yna.co.kr/view/AKR20261216094551005",
+   "t": "EBS 선정 '21세기 최고의 한국소설' 1위에 '소년이 온다'",
+   "u": "https://www.yna.co.kr/view/AKR20261217098000005",
    "s": "연합뉴스"
   },
   {
-   "t": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
-   "u": "https://www.yna.co.kr/view/AKR20261216094500005",
+   "t": "김남지, 암 투병 남편 향한 신곡 '당신이 나의 행복'",
+   "u": "https://www.yna.co.kr/view/AKR20261217088100005",
    "s": "연합뉴스"
   },
   {
-   "t": "거장 오시이 마모루 애니 '천사의 알', 41년 만에 개봉",
-   "u": "https://www.yna.co.kr/view/AKR20261216167400005",
+   "t": "신인 가수 코이, 묵직한 딥알앤비 신곡 '블러프'",
+   "u": "https://www.yna.co.kr/view/AKR20261217082300005",
    "s": "연합뉴스"
   },
   {
-   "t": "코쿤/정국 '러브 이즈 블라인드', 빌보드 디지털 송 세일즈 1위",
-   "u": "https://www.yna.co.kr/view/AKR20261216166900005",
+   "t": "이하늘/정재용, 듀오 'DOC'로 새 출발…싱글 '보일러' 발표",
+   "u": "https://www.yna.co.kr/view/AKR20261217079000005",
    "s": "연합뉴스"
   },
   {
-   "t": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
-   "u": "https://www.yna.co.kr/view/AKR20261216164300017",
+   "t": "스키즈, 오늘 새 디지털 앨범…자작곡 등 총 21곡 수록",
+   "u": "https://www.yna.co.kr/view/AKR20261217077900005",
    "s": "연합뉴스"
   },
   {
-   "t": "건강정보 프로그램/홈쇼핑 연계편성 698회…전년보다 2.2%↓",
-   "u": "https://www.yna.co.kr/view/AKR20261216152600017",
+   "t": "KT 스튜디오지니, 구글 AI 기술로 영화/드라마 제작",
+   "u": "https://www.yna.co.kr/view/AKR20261217074000017",
    "s": "연합뉴스"
   },
   {
-   "t": "김종국, 박원과 신곡 '마음문' 발표",
-   "u": "https://www.yna.co.kr/view/AKR20261216157200005",
+   "t": "방미통위/방미심위, 건강정보프로그램 연계편성 개선 토론회",
+   "u": "https://www.yna.co.kr/view/AKR20261217068700017",
    "s": "연합뉴스"
   },
   {
-   "t": "육성재, 주연작 '나인 투 식스' OST 가창",
-   "u": "https://www.yna.co.kr/view/AKR20261216159400005",
+   "t": "아이들 미연, 내년 1월 생일 기념 첫 팬콘서트",
+   "u": "https://www.yna.co.kr/view/AKR20261217074700005",
    "s": "연합뉴스"
   },
   {
-   "t": "할리우드가 사랑한 길, 캘리포니아 '하이웨이 1'",
-   "u": "https://www.yna.co.kr/view/AKR20261216118100805",
+   "t": "AI에 말 걸면 기분까지 살펴 음악 추천…'멜론 AI' 베타 테스트",
+   "u": "https://www.yna.co.kr/view/AKR20261217066100005",
    "s": "연합뉴스"
   },
   {
-   "t": "박보검, 2년 연속 올해를 빛낸 탤런트…한국갤럽 조사",
-   "u": "https://www.yna.co.kr/view/AKR20261216121300005",
+   "t": "H.O.T.부터 BTS/코르티스까지…K팝 아이돌 30년史 백과사전",
+   "u": "https://www.yna.co.kr/view/AKR20261217060800005",
    "s": "연합뉴스"
   },
   {
-   "t": "김우빈 '기프트' 인기에 원작 웹툰 매출 27배 상승",
-   "u": "https://www.yna.co.kr/view/AKR20261216092000005",
+   "t": "트럼프가 해고 압박한 키멀, ABC와 계약연장…2028년까지 토크쇼",
+   "u": "https://www.yna.co.kr/view/AKR20261217057500075",
    "s": "연합뉴스"
   },
   {
-   "t": "서장훈/이찬원 출연 예능 '상속전야' 내달 20일 첫선",
-   "u": "https://www.yna.co.kr/view/AKR20261216088900005",
+   "t": "임형주, 크리스마스이브 독창회…캐럴/K팝 등 장르 망라",
+   "u": "https://www.yna.co.kr/view/AKR20261217051700005",
    "s": "연합뉴스"
   },
   {
-   "t": "김희애/노상현의 치명적 로맨스…'골드디거' 내년 1월 첫선",
-   "u": "https://www.yna.co.kr/view/AKR20261216051100005",
+   "t": "속초 국제 음식영화제 성황리 마무리…영화 보고 음식 맛보고",
+   "u": "https://www.yna.co.kr/view/AKR20261217050200062",
    "s": "연합뉴스"
   },
   {
-   "t": "엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
-   "u": "https://www.yna.co.kr/view/AKR20261216087000005",
+   "t": "KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
+   "u": "https://www.yna.co.kr/view/AKR20261217035500005",
    "s": "연합뉴스"
   },
   {
-   "t": "황가람 '나는 반딧불', 금영노래방 연간 차트 2년 연속 1위",
-   "u": "https://www.yna.co.kr/view/AKR20261216082600005",
+   "t": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상",
+   "u": "https://www.yna.co.kr/view/AKR20261217027000075",
    "s": "연합뉴스"
   }
  ],
  "tech": [
   {
-   "t": "스마일게이트 '카제나', 결식 우려 아동에 기부 캠페인",
-   "u": "https://zdnet.co.kr/view/?no=20261216163931",
+   "t": "웹젠 'R2 오리진', 겨울 한정 이벤트 던전 개방",
+   "u": "https://zdnet.co.kr/view/?no=20261217115542",
    "s": "ZDNet"
   },
   {
-   "t": "EL토닉, AI 시공간 빅데이터 고속 연산 기술로 국가 신기술 지정",
-   "u": "https://zdnet.co.kr/view/?no=20261216173932",
+   "t": "엔씨, 임직원 물품/IT기기 1867점 기부…지역사회 지원",
+   "u": "https://zdnet.co.kr/view/?no=20261217115438",
    "s": "ZDNet"
   },
   {
-   "t": "방미통위, SKB 데이터센터/해저케이블 사업 분할 허가",
-   "u": "https://zdnet.co.kr/view/?no=20261216173826",
+   "t": "워게이밍 '월드 오브 탱크', 연말 맞아 이용자 전원에 전차 무료 제공",
+   "u": "https://zdnet.co.kr/view/?no=20261217115314",
    "s": "ZDNet"
   },
   {
-   "t": "액토즈소프트 '라테일', 마녀의 밤 겨울 1차 업데이트",
-   "u": "https://zdnet.co.kr/view/?no=20261216163700",
+   "t": "네오위즈 '디제이맥스 리스펙트 V', 신규 DLC 'V 스테이지' 출시",
+   "u": "https://zdnet.co.kr/view/?no=20261217115154",
    "s": "ZDNet"
   },
   {
-   "t": "국표원, 수열원 히트펌프 국가표준(KS) 제정 추진",
-   "u": "https://zdnet.co.kr/view/?no=20261216173243",
+   "t": "후지필름코리아, 미러리스 신제품 'X",
+   "u": "https://zdnet.co.kr/view/?no=20261217121743",
    "s": "ZDNet"
   },
   {
-   "t": "엔씨 '러브비트', 대학생 아티스트와 협업한 오리지널 음원 10곡 발매",
-   "u": "https://zdnet.co.kr/view/?no=20261216163419",
+   "t": "드래곤플라이 '스페셜포스리마스터', 내년 4월 동남아 진출",
+   "u": "https://zdnet.co.kr/view/?no=20261217115033",
    "s": "ZDNet"
   },
   {
-   "t": "마쓰야마 항공권 발권 72%↑…마이리얼트립, 일본 소도시 겨울 여행 공략",
-   "u": "https://zdnet.co.kr/view/?no=20261216172500",
+   "t": "빛을 머금은 한지, 자개를 입은 금고…2026 공예트렌드페어 가보니",
+   "u": "https://zdnet.co.kr/view/?no=20261217121014",
    "s": "ZDNet"
   },
   {
-   "t": "장인화, 포스코 회장 연임 도전…현직 프리미엄 없이 경쟁",
-   "u": "https://zdnet.co.kr/view/?no=20261216172132",
+   "t": "PR 뉴스와이어, 지지통신 및 야후 재팬 뉴스 추가로 일본 배포 네트워크 확대",
+   "u": "https://zdnet.co.kr/view/?no=20261217121005",
    "s": "ZDNet"
   },
   {
-   "t": "KTis 노사, 홀몸 어르신 겨울나기 지원",
-   "u": "https://zdnet.co.kr/view/?no=20261216171911",
+   "t": "현대오토에버 수장 1년 만에 교체…다음 승부처는 AI 인프라",
+   "u": "https://zdnet.co.kr/view/?no=20261217114156",
    "s": "ZDNet"
   },
   {
-   "t": "삼성전자, IEEE 석학회원 2명 배출…최광표 마스터/이석준 랩장 선정",
-   "u": "https://zdnet.co.kr/view/?no=20261216170831",
+   "t": "해피엘리먼츠 '앙상블스타즈', 서비스 6주년 기념 온/오프라인 행사 개최",
+   "u": "https://zdnet.co.kr/view/?no=20261217114844",
    "s": "ZDNet"
   },
   {
-   "t": "공정거래위원회",
-   "u": "https://zdnet.co.kr/view/?no=20261216171532",
+   "t": "AI가 기업 운영 방식 바꾼다…IBM \"2027년 조직/원가 구조 재편\"",
+   "u": "https://zdnet.co.kr/view/?no=20261217115050",
    "s": "ZDNet"
   },
   {
-   "t": "\"IPTV 1800만대 시청 데이터로 TV광고 경쟁력 높여야\"",
-   "u": "https://zdnet.co.kr/view/?no=20261216164956",
+   "t": "김경배 공진원장 \"공예를 즐기고 소장하는 경험까지\"…2026 공예트렌드페어 개막",
+   "u": "https://zdnet.co.kr/view/?no=20261217115526",
    "s": "ZDNet"
   },
   {
-   "t": "ST마이크로, PIC어드밴스드 인수...\"실리콘 포토닉스 부문 강화\"",
-   "u": "https://zdnet.co.kr/view/?no=20261216171350",
+   "t": "한중일, 기후위기 극복/대기질 개선 등 기후/환경 현안 머리 맞댄다",
+   "u": "https://zdnet.co.kr/view/?no=20261217111048",
    "s": "ZDNet"
   },
   {
-   "t": "하정우 부위원장 \"모두의 AI, 국민과 함께하는 국가적 도전\"",
-   "u": "https://zdnet.co.kr/view/?no=20261216170624",
+   "t": "유아이패스, 기업 자체 인프라서 AI 에이전트 운영 지원",
+   "u": "https://zdnet.co.kr/view/?no=20261217103226",
    "s": "ZDNet"
   },
   {
-   "t": "한전KDN, 한난 손잡고 재생에너지사업 보급 확대",
-   "u": "https://zdnet.co.kr/view/?no=20261216171228",
+   "t": "앵커노드/업스테이지, AI 게임 에셋 벤치마크 오픈소스로 공개",
+   "u": "https://zdnet.co.kr/view/?no=20261217114719",
    "s": "ZDNet"
   }
  ],
- "memeNews": [
-  {
-   "t": "영혼치유사부터 중드 여주인공 체험까지! 인기 릴스로 읽는 SNS 트렌드",
-   "u": "https://gogumafarm.kr/%ec%98%81%ed%98%bc%ec%b9%98%ec%9c%a0%ec%82%ac%eb%b6%80%ed%84%b0-%ec%a4%91%eb%93%9c-%ec%97%ac%ec%a3%bc%ec%9d%b8%ea%b3%b5-%ec%b2%b4%ed%97%98%ea%b9%8c%ec%a7%80-%ec%9d%b8%ea%b8%b0-%eb%a6%b4%ec%8a%a4/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "2026 연말 결산 콘텐츠 모음! 플랫폼 사례와 SNS 인기 포맷",
-   "u": "https://gogumafarm.kr/2026-%ec%97%b0%eb%a7%90-%ea%b2%b0%ec%82%b0-%ec%bd%98%ed%85%90%ec%b8%a0-%eb%aa%a8%ec%9d%8c-%ed%94%8c%eb%9e%ab%ed%8f%bc-%ec%82%ac%eb%a1%80%ec%99%80-sns-%ec%9d%b8%ea%b8%b0-%ed%8f%ac%eb%a7%b7/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "요즘 피드를 점령한 로블록스 애니메이션! 인기 포맷부터 브랜드 활용까지 총정리",
-   "u": "https://gogumafarm.kr/%ec%9a%94%ec%a6%98-%ed%94%bc%eb%93%9c%eb%a5%bc-%ec%a0%90%eb%a0%b9%ed%95%9c-%eb%a1%9c%eb%b8%94%eb%a1%9d%ec%8a%a4-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ec%85%98-%ec%9d%b8%ea%b8%b0-%ed%8f%ac%eb%a7%b7/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "오늘의 뉴스클리핑과 AI 트렌드",
-   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-ai-%ed%8a%b8%eb%a0%8c%eb%93%9c-66/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "혼자 보기 아까운 유튜브 브이로그 채널, Z세대에게 바로 물어봤어요!",
-   "u": "https://gogumafarm.kr/%ed%98%bc%ec%9e%90-%eb%b3%b4%ea%b8%b0-%ec%95%84%ea%b9%8c%ec%9a%b4-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%eb%b8%8c%ec%9d%b4%eb%a1%9c%ea%b7%b8-%ec%b1%84%eb%84%90-z%ec%84%b8%eb%8c%80%ec%97%90%ea%b2%8c-%eb%b0%94/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "올겨울 떠오르는 트렌드는? 타임라인을 채운 겨울 소재 15선",
-   "u": "https://gogumafarm.kr/%ec%98%ac%ea%b2%a8%ec%9a%b8-%eb%96%a0%ec%98%a4%eb%a5%b4%eb%8a%94-%ed%8a%b8%eb%a0%8c%eb%93%9c%eb%8a%94-%ed%83%80%ec%9e%84%eb%9d%bc%ec%9d%b8%ec%9d%84-%ec%b1%84%ec%9a%b4-%ea%b2%a8%ec%9a%b8-%ec%86%8c/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "안 쓰는 이모티콘, 옷, 책 바꿔드려요! 요즘 주목받은 브랜드 교환 마케팅",
-   "u": "https://gogumafarm.kr/%ec%95%88-%ec%93%b0%eb%8a%94-%ec%9d%b4%eb%aa%a8%ed%8b%b0%ec%bd%98-%ec%98%b7-%ec%b1%85-%eb%b0%94%ea%bf%94%eb%93%9c%eb%a0%a4%ec%9a%94-%ec%9a%94%ec%a6%98-%ec%a3%bc%eb%aa%a9%eb%b0%9b%ec%9d%80-%eb%b8%8c/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "오늘의 뉴스클리핑과 유튜브 트렌드",
-   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%ed%8a%b8%eb%a0%8c%eb%93%9c-181/",
-   "s": "고구마팜"
-  }
- ]
+ "memeNews": []
 }
