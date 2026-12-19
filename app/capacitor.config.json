@@ -1,0 +1,11 @@
+{
+  "appId": "io.github.hbass88.yott",
+  "appName": "요뜨",
+  "webDir": "www",
+  "server": {
+    "url": "https://hbass88.github.io/yott/",
+    "androidScheme": "https",
+    "errorPath": "offline.html"
+  },
+  "android": { "backgroundColor": "#FBFAF6" }
+}
