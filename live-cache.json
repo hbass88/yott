@@ -1,293 +1,335 @@
 {
- "updated": "2026-12-27T04:09:31.672Z",
+ "updated": "2026-12-28T04:38:50.708Z",
  "trends": [
   {
-   "title": "12월 27일",
-   "traffic": "100+",
-   "items": [
-    {
-     "t": "2026년 12월 26일 띠별 운세",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&amp;mediaCodeNo=257",
-     "s": "이데일리"
-    },
-    {
-     "t": "12월 27일 띠별",
-     "u": "https://www.namdonews.com/news/articleView.html?idxno=933048",
-     "s": "남도일보"
-    },
-    {
-     "t": "2026년 12월 27일",
-     "u": "https://www.hankookilbo.com/news/article/A2026122410550000905",
-     "s": "한국일보"
-    }
-   ]
-  },
-  {
-   "title": "한국경제",
-   "traffic": "200+",
-   "items": [
-    {
-     "t": "'AI 거품 터지면 韓/대만 최대 피해…세계 경제 1조7000억달러 증발'",
-     "u": "https://www.hankyung.com/article/202612273498i",
-     "s": "한국경제"
-    },
-    {
-     "t": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855306",
-     "s": "제민일보"
-    },
-    {
-     "t": "내년 한 해만 1000조 빌린다…美테크기업 빚, 한국 덮치나",
-     "u": "https://www.koreadaily.com/article/20261223120042565",
-     "s": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "title": "서인영",
-   "traffic": "2000+",
-   "items": [
-    {
-     "t": "“1억 꽃 알레르기” 진짜였나..서인영, 꽃 한 송이 없는 신부대기실 ‘눈길’",
-     "u": "https://www.chosun.com/entertainments/music/2026/12/26/MMYDCNLDGAZTGYZQGFRDANJQMQ/",
-     "s": "조선일보"
-    },
-    {
-     "t": "가수 서인영, 6세 연상 사업가와 재혼 … 교회서 소박한 예식",
-     "u": "https://www.khan.co.kr/article/202612261420001",
-     "s": "경향신문"
-    },
-    {
-     "t": "조민아, ‘25년 지기’ 서인영 결혼에 눈물…“딸 시집 보내는 느낌”",
-     "u": "https://www.mk.co.kr/news/hot-issues/12243216",
-     "s": "매일경제"
-    }
-   ]
-  },
-  {
-   "title": "새해",
-   "traffic": "1000+",
-   "items": [
-    {
-     "t": "불꽃놀이에 123층 해돋이까지…도심서 즐기는 새해맞이",
-     "u": "https://www.sedaily.com/article/20131007",
-     "s": "서울경제"
-    },
-    {
-     "t": "불꽃쇼부터 첫 일출까지…서울 곳곳서 새해맞이 행사",
-     "u": "https://www.newsis.com/view/NISX20261226_0003924283",
-     "s": "뉴시스"
-    },
-    {
-     "t": "555m 초대형 트리에 바닷속 산타까지…롯데월드타워의 크리스마스",
-     "u": "https://www.greened.kr/news/articleView.html?idxno=358670",
-     "s": "녹색경제신문"
-    }
-   ]
-  },
-  {
-   "title": "이투스교육",
-   "traffic": "200+",
-   "items": [
-    {
-     "t": "'일타강사' 이지영 '더는 못하겠다' 최후통첩…대체 무슨 일",
-     "u": "https://www.hankyung.com/article/2026122518407",
-     "s": "한국경제"
-    },
-    {
-     "t": "이지영 `인강 중단` 예고에 이투스 긴급 사과…그런데 수강료는?",
-     "u": "https://www.imaeil.com/page/view/2026122519103706004",
-     "s": "매일신문"
-    },
-    {
-     "t": "“1.7만원 강의 원상 복구하라” 이지영 최후통첩에…이투스 결국",
-     "u": "https://www.koreadaily.com/article/20261224215158369",
-     "s": "미주중앙일보"
-    }
-   ]
-  },
-  {
-   "title": "직원",
+   "title": "과천선",
    "traffic": "500+",
    "items": [
     {
-     "t": "낮엔 사장님, 밤엔 '자기야'…직원 3명에 '5000만원 물어내' 왜?",
-     "u": "https://www.hankyung.com/article/202612238402i",
-     "s": "한국경제"
+     "t": "'위례과천선 양재IC역 신설 추진'…국토부, 제3자 제안공고",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925392",
+     "s": "뉴시스"
     },
     {
-     "t": "'종무식 없으니 빨리 휴가들 가세요'…대기업 직원들 환호",
-     "u": "https://www.hankyung.com/article/2026122523841",
-     "s": "한국경제"
+     "t": "위례과천선/CTX, 사업자 선정 절차 착수… 3자 공고 실시",
+     "u": "https://news.mtn.co.kr/article/2026122723291092534",
+     "s": "MTN 머니투데이방송"
     },
     {
-     "t": "재계, 종무식 없이 차분한 연말 맞이‥재충전 후 신년 집중",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10003183_36932.html",
-     "s": "MBC 뉴스"
+     "t": "제2용서 지하고속도로 추진 … 수지~금토 6분대",
+     "u": "https://www.yonginilbo.com/news/article.html?no=112349",
+     "s": "용인신문"
     }
    ]
   },
   {
-   "title": "부산 도시철도 2호선",
+   "title": "황현필",
    "traffic": "200+",
-   "items": []
+   "items": [
+    {
+     "t": "'나쁜 어른들에 이용당하지 않길'…황현필, 민주당 떠나며 남긴 당부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
+     "s": "연합뉴스TV"
+    },
+    {
+     "t": "'대학생 방향성 잘못' vs '청심이 천심'...역사 강사들의 엇갈린 평가",
+     "u": "https://news.jtbc.co.kr/article/NB12335068",
+     "s": "JTBC"
+    },
+    {
+     "t": "의견 갈린 한국사 강사…“방향성 잘못” vs “靑心이 天心”",
+     "u": "https://ichannela.com/news/detail/000000566268.do",
+     "s": "채널A"
+    }
+   ]
+  },
+  {
+   "title": "서민금융진흥원",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
+     "u": "https://www.yna.co.kr/view/AKR20261228050800002",
+     "s": "연합뉴스"
+    },
+    {
+     "t": "금융권 지원사업 한눈에…서금원, 통합 안내 서비스 개시",
+     "u": "https://www.ajunews.com/view/20261228094148948",
+     "s": "아주경제"
+    },
+    {
+     "t": "생계부터 창업까지, 5대 금융지주 지원사업 135개 ‘한눈에’",
+     "u": "https://mbiz.heraldcorp.com/article/10981414",
+     "s": "헤럴드경제"
+    }
+   ]
+  },
+  {
+   "title": "한국고속철도",
+   "traffic": "200+",
+   "items": [
+    {
+     "t": "서울~홍성 2시간 거리 ‘41분’ 만에 간다///서해안 KTX 건설 본격화",
+     "u": "https://www.khan.co.kr/article/202612271525001",
+     "s": "경향신문"
+    },
+    {
+     "t": "서울~홍성 40분대…서해안 고속철도 시대 열린다",
+     "u": "https://www.electimes.com/news/articleView.html?idxno=376663",
+     "s": "전기신문"
+    },
+    {
+     "t": "서울∼홍성 철도로 2시간→41분…2035년 서해선∼경부선 잇는다",
+     "u": "https://www.yna.co.kr/view/AKR20261225025900003",
+     "s": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "title": "고성군",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "고성군, 레미콘 업종변경 불가처분 행정소송 2심 승소",
+     "u": "https://www.viva100.com/article/20261228500414",
+     "s": "브릿지경제"
+    },
+    {
+     "t": "고성군, 레미콘 업종변경 불가처분 행정소송 2심 승소",
+     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2431712",
+     "s": "웹이코노미"
+    },
+    {
+     "t": "고성군 '레미콘 업종 변경 불가처분' 행소 2심도 승소",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925757",
+     "s": "뉴시스"
+    }
+   ]
+  },
+  {
+   "title": "로봇",
+   "traffic": "2000+",
+   "items": [
+    {
+     "t": "두산로보틱스, CES서 엔비디아 손잡고 AI 연마 로봇 첫 공개",
+     "u": "https://www.yna.co.kr/view/AKR20261228040400003",
+     "s": "연합뉴스"
+    },
+    {
+     "t": "크림봇, CES 2027서 자체 브랜드 ‘NEXA’ 공개…로봇/키오스크 통합 운영 플랫폼 첫선",
+     "u": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252374",
+     "s": "시선뉴스"
+    },
+    {
+     "t": "두산로보틱스, 로봇 작업 설정도 AI에 맡긴다..제조공정 자동화 고도화",
+     "u": "https://kpenews.com/View.aspx?No=4376170",
+     "s": "한국정경신문"
+    }
+   ]
+  },
+  {
+   "title": "이지현",
+   "traffic": "1000+",
+   "items": [
+    {
+     "t": "이지현, 미용실 ‘주 1일 근무설’ 해명…“몸이 부서져라 일해”",
+     "u": "https://www.mk.co.kr/news/hot-issues/12243971",
+     "s": "매일경제"
+    },
+    {
+     "t": "쥬얼리 이지현, ‘주 1일 근무설’에 “몸이 부서져라 일해”",
+     "u": "https://www.donga.com/news/Culture/article/all/20261228/135273550/1",
+     "s": "동아일보"
+    },
+    {
+     "t": "이지현, 미용사 됐는데 주 6일을 쉰다?…'화요일만 근무' 근황에 갑론을박",
+     "u": "https://www.chosun.com/entertainments/enter_general/2026/12/27/GZSDSM3BGMYDMOLCGUZGCOLGMM/",
+     "s": "조선일보"
+    }
+   ]
+  },
+  {
+   "title": "포포비치",
+   "traffic": "1000+",
+   "items": [
+    {
+     "t": "포포비치 호주 축구대표팀 감독 사임…K리그1 울산 지휘봉 잡나(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261228054351007",
+     "s": "연합뉴스"
+    },
+    {
+     "t": "포포비치 호주 축구대표팀 감독 사임…클럽팀 사령탑 복귀 도전",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912169",
+     "s": "SBS 뉴스"
+    },
+    {
+     "t": "호주 국대 감독이 한국에 온다...토니 포포비치, K리그 팀과 계약 합의",
+     "u": "https://www.mk.co.kr/news/sports/12244038",
+     "s": "매일경제"
+    }
+   ]
   }
  ],
  "ent": [
   {
-   "t": "진정한 파트너 된 장나라/김혜윤…'굿파트너2' 자체최고 시청률",
-   "u": "https://www.yna.co.kr/view/AKR20261227017400005",
+   "t": "수지 \"모순을 지닌 인물에 끌려요…작품 선택 기준 뚜렷해져\"",
+   "u": "https://www.yna.co.kr/view/AKR20261228083900005",
    "s": "연합뉴스"
   },
   {
-   "t": "드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록",
-   "u": "https://www.yna.co.kr/view/AKR20261227014700075",
+   "t": "김준수 '낙필성서', 中 저우좡 관광 홍보 주제곡 선정",
+   "u": "https://www.yna.co.kr/view/AKR20261228083000005",
    "s": "연합뉴스"
   },
   {
-   "t": "스키즈/한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
-   "u": "https://www.yna.co.kr/view/AKR20261226050800005",
+   "t": "걸스데이/'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+   "u": "https://www.yna.co.kr/view/AKR20261228083700005",
    "s": "연합뉴스"
   },
   {
-   "t": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-   "u": "https://www.yna.co.kr/view/AKR20261227002000005",
+   "t": "\"올해 아시아 최고 승자는 블랙핑크 리사\"<美경제방송>",
+   "u": "https://www.yna.co.kr/view/AKR20261228074800009",
    "s": "연합뉴스"
   },
   {
-   "t": "크래비티, 7주년 앞두고 소속사와 전원 재계약…\"활동으로 보답\"",
-   "u": "https://www.yna.co.kr/view/AKR20261226031900005",
+   "t": "뮤지컬로 빚은 사랑의 사계절…'쉘부르의 우산' 4K 재개봉",
+   "u": "https://www.yna.co.kr/view/AKR20261228075000005",
    "s": "연합뉴스"
   },
   {
-   "t": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
-   "u": "https://www.yna.co.kr/view/AKR20261226032700075",
+   "t": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
+   "u": "https://www.yna.co.kr/view/AKR20261228069000005",
    "s": "연합뉴스"
   },
   {
-   "t": "우주소녀 설아, 오늘 새 디지털 싱글 '블라인드 스폿'",
-   "u": "https://www.yna.co.kr/view/AKR20261226021100005",
+   "t": "빅뱅, 일본 4대 돔 투어 마쳐…48만5천명 동원",
+   "u": "https://www.yna.co.kr/view/AKR20261228057600005",
    "s": "연합뉴스"
   },
   {
-   "t": "야구로 얽힌 인연…한효주/공명 '너의 그라운드' 1.6% 출발",
-   "u": "https://www.yna.co.kr/view/AKR20261226020200005",
+   "t": "12세 초등학생이 담배 피우는 드라마…OTT에선 왜 가능할까",
+   "u": "https://www.yna.co.kr/view/AKR20261227026800005",
    "s": "연합뉴스"
   },
   {
-   "t": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
-   "u": "https://www.yna.co.kr/view/AKR20261226017800005",
+   "t": "아이돌로 오해해 납치된 세친구…넷플릭스 '빛을 따라가면' 제작",
+   "u": "https://www.yna.co.kr/view/AKR20261228051000005",
    "s": "연합뉴스"
   },
   {
-   "t": "30주년 노브레인 \"무대 위 불타는 심장은 결코 꺼지지 않는다\"",
-   "u": "https://www.yna.co.kr/view/AKR20261225041500005",
+   "t": "SM, 12년간 사회공헌 활동으로 25만명 지원",
+   "u": "https://www.yna.co.kr/view/AKR20261228048000005",
    "s": "연합뉴스"
   },
   {
-   "t": "금단의 숲 '와일드우드'/서울의 겨울 풍경 '겨울날들'",
-   "u": "https://www.yna.co.kr/view/AKR20261224159200005",
+   "t": "CJ제일제당, '흑백요리사3' 파트너 참여…식재료 140여종 지원",
+   "u": "https://www.yna.co.kr/view/AKR20261228039900030",
    "s": "연합뉴스"
   },
   {
-   "t": "방송광고 규제 풀었지만…방송시장 회복 여부는 '안갯속'",
-   "u": "https://www.yna.co.kr/view/AKR20261221149200017",
+   "t": "가사도우미 염정아/집주인 문가영…영화 '투피스' 크랭크인",
+   "u": "https://www.yna.co.kr/view/AKR20261228041200005",
    "s": "연합뉴스"
   },
   {
-   "t": "오메가사피엔, 군 복무 중 첫 포크 미니앨범 '기타와 나' 발표",
-   "u": "https://www.yna.co.kr/view/AKR20261225038500005",
+   "t": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+   "u": "https://www.yna.co.kr/view/AKR20261228038800005",
    "s": "연합뉴스"
   },
   {
-   "t": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
-   "u": "https://www.yna.co.kr/view/AKR20261225038300005",
+   "t": "성탄절 연휴에도 '어벤져스' 1위…'듄3'은 예매율 선두",
+   "u": "https://www.yna.co.kr/view/AKR20261228037300005",
    "s": "연합뉴스"
   },
   {
-   "t": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-   "u": "https://www.yna.co.kr/view/AKR20261225026251005",
+   "t": "허남준/장근석/박희순의 생존 복수극…'화폐개혁' 내년 방송",
+   "u": "https://www.yna.co.kr/view/AKR20261228031900005",
    "s": "연합뉴스"
   }
  ],
  "tech": [
   {
-   "t": "김지훈 LG헬로비전 대표 \"현장에 권한을, 구성원에게 AI를”",
-   "u": "https://zdnet.co.kr/view/?no=20261227074857",
+   "t": "디에스엠 9.81파크 제주, 관광공사 MICE 협약관광지 3회 연속 선정",
+   "u": "https://zdnet.co.kr/view/?no=20261228125648",
    "s": "ZDNet"
   },
   {
-   "t": "해킹조직 아누비스 \"프랑스 대형 로펌 자료 991GB 탈취\"",
-   "u": "https://zdnet.co.kr/view/?no=20261227101547",
+   "t": "우주관련 발사대/시험시설/원격탐사 수출 전무",
+   "u": "https://zdnet.co.kr/view/?no=20261228100008",
    "s": "ZDNet"
   },
   {
-   "t": "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
-   "u": "https://zdnet.co.kr/view/?no=20261227103001",
+   "t": "‘액티브X 퇴출’ 앞장선 오정택 국립전파연구원 과장, 근정포장",
+   "u": "https://zdnet.co.kr/view/?no=20261228095855",
    "s": "ZDNet"
   },
   {
-   "t": "LG전자 \"B2B AI홈 솔루션 글로벌 서비스 확대\"",
-   "u": "https://zdnet.co.kr/view/?no=20261227091815",
+   "t": "새해 산업기상도, 반도체만 '쾌청'…철강/자동차 등 6개 업종 '흐림'",
+   "u": "https://zdnet.co.kr/view/?no=20261228084947",
    "s": "ZDNet"
   },
   {
-   "t": "내 말에 무조건 동의하는 AI...건강 상담도 믿어도 될까",
-   "u": "https://zdnet.co.kr/view/?no=20261227100015",
+   "t": "공공 LLM 서비스 77%가 외산…국산 AI 현주소는",
+   "u": "https://zdnet.co.kr/view/?no=20261228095228",
    "s": "ZDNet"
   },
   {
-   "t": "정기선/이규호 등 80년대생 회장 8명…재계 세대교체 속도",
-   "u": "https://zdnet.co.kr/view/?no=20261227102113",
+   "t": "왓츠랩, CES서 휴머노이드 수주 노린다…개선형 모션 캡처 글러브 선봬",
+   "u": "https://zdnet.co.kr/view/?no=20261228113953",
    "s": "ZDNet"
   },
   {
-   "t": "삼성전자, 에어컨/보일러 합쳤다…올인원 히트펌프 국내 출시",
-   "u": "https://zdnet.co.kr/view/?no=20261227095303",
+   "t": "한미마이크로닉스, GPU 냉각효율 높이는 주변기기 출시",
+   "u": "https://zdnet.co.kr/view/?no=20261228112347",
    "s": "ZDNet"
   },
   {
-   "t": "SOOP, AI가 스트리머 방송 분석하고 기획까지…플랫폼 전면 개편",
-   "u": "https://zdnet.co.kr/view/?no=20261227095126",
+   "t": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
+   "u": "https://zdnet.co.kr/view/?no=20261228110912",
    "s": "ZDNet"
   },
   {
-   "t": "메타 AI 안경 만드는 에실로룩소티카, 북미 안경업체 인수",
-   "u": "https://zdnet.co.kr/view/?no=20261225112121",
+   "t": "KIST",
+   "u": "https://zdnet.co.kr/view/?no=20261228105332",
    "s": "ZDNet"
   },
   {
-   "t": "삼성D, 주사율 최대 '1100Hz' 초고성능 게이밍 QD",
-   "u": "https://zdnet.co.kr/view/?no=20261227090730",
+   "t": "하이트진로, 쪽방촌 주민 1500명에 '온기' 전해...\"안전한 겨울나기 지원\"",
+   "u": "https://zdnet.co.kr/view/?no=20261228111353",
    "s": "ZDNet"
   },
   {
-   "t": "백화점 설 선물세트 사전예약…소포장 한우부터 해외여행까지",
-   "u": "https://zdnet.co.kr/view/?no=20261227091635",
+   "t": "한국산업단지공단",
+   "u": "https://zdnet.co.kr/view/?no=20261228111211",
    "s": "ZDNet"
   },
   {
-   "t": "\"엄마, 산타 진짜 없어\"...뭐라 답했나요",
-   "u": "https://zdnet.co.kr/view/?no=20261227093454",
+   "t": "ST마이크로, PIC어드밴스드 인수 완료",
+   "u": "https://zdnet.co.kr/view/?no=20261228111102",
    "s": "ZDNet"
   },
   {
-   "t": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
-   "u": "https://zdnet.co.kr/view/?no=20261224225112",
+   "t": "오동석 넥슨 디렉터 \"빈딕투스: 디파잉 페이트, 능력치보다 액션 실력 중요\"",
+   "u": "https://zdnet.co.kr/view/?no=20261228110821",
    "s": "ZDNet"
   },
   {
-   "t": "컴투스 '제우스', 반짝 흥행 아니었다…새해 글로벌 출격",
-   "u": "https://zdnet.co.kr/view/?no=20261224193801",
+   "t": "CJ제일제당, '흑백요리사3'도 함께...식재료 140여종 지원",
+   "u": "https://zdnet.co.kr/view/?no=20261228104144",
    "s": "ZDNet"
   },
   {
-   "t": "\"연말엔 일하는 척\"...영국 직장인 절반 가짜 근무",
-   "u": "https://zdnet.co.kr/view/?no=20261227092352",
+   "t": "검색/쇼핑 넘어 AI가 개발 맡는다...인간 통제력 시험대",
+   "u": "https://zdnet.co.kr/view/?no=20261228110316",
    "s": "ZDNet"
   }
  ],
  "memeNews": [
+  {
+   "t": "오늘의 뉴스클리핑과 커머스 트렌드",
+   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%bb%a4%eb%a8%b8%ec%8a%a4-%ed%8a%b8%eb%a0%8c%eb%93%9c-172/",
+   "s": "고구마팜"
+  },
   {
    "t": "오늘의 뉴스클리핑과 영상/캠페인 트렌드",
    "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%98%81%ec%83%81-%ec%ba%a0%ed%8e%98%ec%9d%b8-%ed%8a%b8%eb%a0%8c%eb%93%9c-167/",
@@ -321,11 +363,6 @@
   {
    "t": "신제품, 굿즈, 팝업까지! 제과업계 3대장 오리온/롯데웰푸드/크라운해태 마케팅 분석",
    "u": "https://gogumafarm.kr/%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b5%bf%ec%a6%88-%ed%8c%9d%ec%97%85%ea%b9%8c%ec%a7%80-%ec%a0%9c%ea%b3%bc%ec%97%85%ea%b3%84-3%eb%8c%80%ec%9e%a5-%ec%98%a4%eb%a6%ac%ec%98%a8%c2%b7%eb%a1%af%eb%8d%b0/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "오늘의 뉴스클리핑과 유튜브 트렌드",
-   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%ed%8a%b8%eb%a0%8c%eb%93%9c-182/",
    "s": "고구마팜"
   }
  ]
