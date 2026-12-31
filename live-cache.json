@@ -1,251 +1,340 @@
 {
- "updated": "2026-12-30T04:50:31.141Z",
+ "updated": "2026-12-31T04:54:45.646Z",
  "trends": [
   {
-   "title": "양자 컴퓨터",
+   "title": "인천신항",
    "traffic": "200+",
    "items": [
     {
-     "t": "양자내성암호 전환 더 서두를까…류제명 '일정 추가 점검'",
-     "u": "https://www.yna.co.kr/view/AKR20261229091400017",
+     "t": "주한인도대사, 인천항 방문…신규 항로 개설 등 협력 논의",
+     "u": "https://www.yna.co.kr/view/AKR20261230063100065",
      "s": "연합뉴스"
     },
     {
-     "t": "크립토랩, 양자내성암호 전환 서비스 출시…무료 진단부터 전환까지",
-     "u": "https://www.etnews.com/20261230000209",
-     "s": "전자신문"
+     "t": "주한인도대사 인천항 방문…한",
+     "u": "https://www.kyeonggi.com/article/20261230580364",
+     "s": "경기일보"
     },
     {
-     "t": "수산아이앤티, SWG/SSL 제품에 PQC 적용 완료",
-     "u": "https://zdnet.co.kr/view/?no=20261230082853",
-     "s": "지디넷코리아"
+     "t": "인도 물동량 늘어난 인천항… 정기 항로 재개설 모색",
+     "u": "https://www.kyeongin.com/article/1778025",
+     "s": "경인일보"
     }
    ]
   },
   {
-   "title": "박병은",
+   "title": "세액공제",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "근로장려금 대상/지급액 확대…월세공제 한도 늘려",
+     "u": "https://www.yna.co.kr/view/AKR20261230130100002",
+     "s": "연합뉴스"
+    },
+    {
+     "t": "월세 세액공제 최대 238만 원…다주택자 양도세 중과 2년간 완화",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/20261231102341224983d402397f_1",
+     "s": "글로벌이코노믹"
+    },
+    {
+     "t": "美日 앞다퉈 첨단산업 지원 … 韓 최우선 과제는 '세액공제'",
+     "u": "https://stock.mk.co.kr/news/view/1225902",
+     "s": "매일경제 마켓"
+    }
+   ]
+  },
+  {
+   "title": "여군",
    "traffic": "500+",
    "items": [
     {
-     "t": "49세 박병은, 내년 3월 결혼…“오래 교제한 비연예인”",
-     "u": "https://www.donga.com/news/Culture/article/all/20261230/135289657/2",
+     "t": "합참 작전본부장에 첫 해군 곽광섭…최초 여성 사단장 탄생(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261231049351504",
+     "s": "연합뉴스"
+    },
+    {
+     "t": "국방부, 후반기 장성 인사 단행…합참 작전본부장에 첫 해군, 육군 첫 여군 사단장",
+     "u": "https://www.donga.com/news/Politics/article/all/20261231/135297538/1",
      "s": "동아일보"
     },
     {
-     "t": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
-     "u": "https://www.yna.co.kr/view/AKR20261230032700005",
+     "t": "軍 첫 여군 사단장 탄생…합참 작전본부장도 해군 출신 최초",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02125446645684096&amp;mediaCodeNo=257",
+     "s": "이데일리"
+    }
+   ]
+  },
+  {
+   "title": "엘앤에프",
+   "traffic": "100+",
+   "items": [
+    {
+     "t": "엘앤에프, 800억 투자로 인도네시아 전구체업체 지분 40% 인수",
+     "u": "https://www.yna.co.kr/view/AKR20261230158400003",
      "s": "연합뉴스"
     },
     {
-     "t": "배우 박병은, 50세에 품절남 된다…비연예인과 내년 결혼",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261230115552Jj0",
-     "s": "연합뉴스TV"
+     "t": "엘앤에프, 인도네시아 전구체 법인 지분 인수…공급망 강화",
+     "u": "https://www.sedaily.com/article/20132853",
+     "s": "서울경제"
+    },
+    {
+     "t": "엘앤에프, 인니 전구체사 797억 투자…美 규제 리스크 대비",
+     "u": "https://v.daum.net/v/FgYPmVztSN",
+     "s": "Daum"
     }
    ]
   },
   {
-   "title": "한국장학재단",
+   "title": "한국대학신문",
    "traffic": "200+",
-   "items": []
-  },
-  {
-   "title": "새크라멘토 대 필라데피아",
-   "traffic": "500+",
    "items": [
     {
-     "t": "Philadelphia 76ers at Sacramento Kings - NBA Game Summary",
-     "u": "https://www.usatoday.com/sports/nba/event/2026/3019121/boxscore/?itm_source=oembed&amp;itm_medium=sports&amp;itm_campaign=scoreboard&amp;site=USAT&amp;itm_content=NBA&amp;tile=2",
-     "s": "USA Today"
+     "t": "경북전문대 치위생학과, 치과위생사 국가시험 100% 합격 `쾌거`",
+     "u": "https://www.imaeil.com/page/view/2026123011014823074",
+     "s": "매일신문"
     },
     {
-     "t": "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-     "u": "https://www.espn.com/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
-     "s": "ESPN"
+     "t": "구미대 제54회 치과위생사 국가시험 100% 합격",
+     "u": "https://www.veritas-a.com/news/articleView.html?idxno=645607",
+     "s": "베리타스알파"
     },
     {
-     "t": "Jaylen Brown OUT, LeBron James and Joel Embiid available for Sixers",
-     "u": "https://www.libertyballers.com/76ers-injury-report/104570/lebron-james-joel-embiid-both-listed-questionable-for-sixers-kings",
-     "s": "Liberty Ballers"
+     "t": "경운대, 치과위생사 국가시험 100% 합격",
+     "u": "https://www.newsis.com/view/NISX20261230_0003930235",
+     "s": "뉴시스"
     }
    ]
   },
   {
-   "title": "장인화",
+   "title": "디에고 시메오네",
+   "traffic": "2000+",
+   "items": [
+    {
+     "t": "'4250억 어떻게 거절해' 이강인 배신해도 할 말 없다...'명장' 시메오네, 축구 역사상 최고 대우 제안 받아",
+     "u": "https://www.sportschosun.com/football/2026-12-31/202612310100177630013187",
+     "s": "스포츠조선"
+    },
+    {
+     "t": "스페인 매체가 전망한 이강인의 1월…“아시안컵 연기로 대표팀 차출 없어, 공격진 줄부상에 시달리는 AT 마드리드에 큰 힘 될 것” 부상 선수들 복귀 앞두고 더욱 중요해진 역할",
+     "u": "https://sports.donga.com/sports/article/all/20261228/135278774/1",
+     "s": "스포츠동아"
+    },
+    {
+     "t": "마르카: 아틀레티코 2026년 최다 득점자 쇠를로트, 1월 이적 가능성…유벤투스 관심",
+     "u": "https://m.dongqiudi.com/ko/article/100105595",
+     "s": "懂球帝"
+    }
+   ]
+  },
+  {
+   "title": "최혜진",
    "traffic": "200+",
    "items": [
     {
-     "t": "포스코 차기 회장 인선 본격화…장인화 회장 연임에 쏠리는 시선",
-     "u": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993464",
-     "s": "매일경제TV"
+     "t": "LPGA 최혜진, 팬클럽과 함께 보바스어린이재활센터에 1억원 기부",
+     "u": "https://www.yna.co.kr/view/AKR20261230091700007",
+     "s": "연합뉴스"
     },
     {
-     "t": "포스코 회추위, 노조에 흔들려선 안 된다",
-     "u": "https://www.bloter.net/news/articleView.html?idxno=682350",
-     "s": "블로터"
+     "t": "최혜진, 롯데골프단 입단 10주년 앞두고 1억 기부…팬클럽도 함께 뛰었다",
+     "u": "https://www.sedaily.com/article/20132494",
+     "s": "서울경제"
     },
     {
-     "t": "포스코그룹 차기 회장 지원서 이번 주 마감…다음 주 초 1차 후보군 윤곽",
-     "u": "https://www.thebigdata.co.kr/view.php?ud=202612281220569160570d99e4c8_23",
-     "s": "빅데이터뉴스"
+     "t": "프로골퍼 최혜진, 팬들과 1억 기부… 윤이나도 팬클럽과 2883만원 성금",
+     "u": "https://www.chosun.com/national/people/2026/12/31/5G54OCUJ3NDE5OKOCLY77EZAYQ/",
+     "s": "조선일보"
+    }
+   ]
+  },
+  {
+   "title": "대한민국 해군",
+   "traffic": "200+",
+   "items": [
+    {
+     "t": "해병대, 첫 자체 함정 확보…고속전투주정 '청새치' 인도",
+     "u": "https://www.yna.co.kr/view/AKR20261230153500704",
+     "s": "연합뉴스"
+    },
+    {
+     "t": "방사청, 최신예 3600t급 호위함 ‘전남함’ 해군 인도…장거리대잠어뢰 등 최신무기 탑재",
+     "u": "https://www.munhwa.com/article/11642243",
+     "s": "문화일보"
+    },
+    {
+     "t": "고속전투주정 '청새치' 선도함, 해병대에 인도",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916741",
+     "s": "SBS 뉴스"
     }
    ]
   }
  ],
  "ent": [
   {
-   "t": "디즈니+ '현혹' 특별전…'남문호텔로의 초대'",
-   "u": "https://www.yna.co.kr/view/AKR20261230097200005",
+   "t": "CGV, 서울 동대문에 스크린X 개관…국내 50개관으로 늘어",
+   "u": "https://www.yna.co.kr/view/AKR20261231089200005",
    "s": "연합뉴스"
   },
   {
-   "t": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
-   "u": "https://www.yna.co.kr/view/AKR20261230093800005",
+   "t": "영화 '장미의 이름' 4K 무삭제 개봉…움베르토 에코 소설 원작",
+   "u": "https://www.yna.co.kr/view/AKR20261231086300005",
    "s": "연합뉴스"
   },
   {
-   "t": "YG, 내년 신인 보이/걸그룹 선보인다…\"양현석 총괄 제작\"",
-   "u": "https://www.yna.co.kr/view/AKR20261230090300005",
+   "t": "'둠스데이'/'듄 3'에 도전하는 '실조찬'…연초 극장가 격돌",
+   "u": "https://www.yna.co.kr/view/AKR20261231080700005",
    "s": "연합뉴스"
   },
   {
-   "t": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
-   "u": "https://www.yna.co.kr/view/AKR20261230084600005",
+   "t": "이미경 CJ부회장, 2년 연속 버라이어티 '엔터산업 영향력 있는 경영진'",
+   "u": "https://www.yna.co.kr/view/AKR20261231081900005",
    "s": "연합뉴스"
   },
   {
-   "t": "새해 한 달간 명동/광화문에 '해치×쥬만지' 협업 영상 상영",
-   "u": "https://www.yna.co.kr/view/AKR20261230049700004",
+   "t": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
+   "u": "https://www.yna.co.kr/view/AKR20261231071500005",
    "s": "연합뉴스"
   },
   {
-   "t": "자유와 전복 향한 여성들의 노래…영화 '글로리아!' 개봉",
-   "u": "https://www.yna.co.kr/view/AKR20261230082200005",
+   "t": "카더가든, 아프리카 아동 지원 '빨간염소보내기' 캠페인 참여",
+   "u": "https://www.yna.co.kr/view/AKR20261231079000371",
    "s": "연합뉴스"
   },
   {
-   "t": "윤항기, 후배들과 67년 음악 인생 집대성…\"나는 행복합니다!\"",
-   "u": "https://www.yna.co.kr/view/AKR20261230079100005",
+   "t": "베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
+   "u": "https://www.yna.co.kr/view/AKR20261231075500005",
    "s": "연합뉴스"
   },
   {
-   "t": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
-   "u": "https://www.yna.co.kr/view/AKR20261230077700055",
+   "t": "MBN 신년 예능 '무한리필 선수촌'…안정환/김남일 출연",
+   "u": "https://www.yna.co.kr/view/AKR20261231070800005",
    "s": "연합뉴스"
   },
   {
-   "t": "부산영상위원회",
-   "u": "https://www.yna.co.kr/view/AKR20261230073400051",
+   "t": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
+   "u": "https://www.yna.co.kr/view/AKR20261231052100009",
    "s": "연합뉴스"
   },
   {
-   "t": "끝나지 않은 캐럴 열풍…美 빌보드 1∼49위 휩쓸어",
-   "u": "https://www.yna.co.kr/view/AKR20261230061600005",
+   "t": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
+   "u": "https://www.yna.co.kr/view/AKR20261231056600371",
    "s": "연합뉴스"
   },
   {
-   "t": "첸/백현/시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-   "u": "https://www.yna.co.kr/view/AKR20261230067000005",
+   "t": "BTS, 싱가포르 붉게 물들였다…'더 시티 아리랑' 성황",
+   "u": "https://www.yna.co.kr/view/AKR20261231051700005",
    "s": "연합뉴스"
   },
   {
-   "t": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
-   "u": "https://www.yna.co.kr/view/AKR20261230032700005",
+   "t": "배우 한상진, 올해의 부산시 홍보대사…시정 홍보/소통 기여",
+   "u": "https://www.yna.co.kr/view/AKR20261231020200051",
    "s": "연합뉴스"
   },
   {
-   "t": "이제는 너무 멀어진 어린 시절의 단짝들…'우리는 외계인'",
-   "u": "https://www.yna.co.kr/view/AKR20261229166900005",
+   "t": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+   "u": "https://www.yna.co.kr/view/AKR20261231001400005",
    "s": "연합뉴스"
   },
   {
-   "t": "④ 연예인 계약서를 BJ에게…'표준' 뒤 붙은 청구서",
-   "u": "https://www.yna.co.kr/view/AKR20261229182000004",
+   "t": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+   "u": "https://www.yna.co.kr/view/AKR20261231000900005",
    "s": "연합뉴스"
   },
   {
-   "t": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-   "u": "https://www.yna.co.kr/view/AKR20261230003800005",
+   "t": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
+   "u": "https://www.yna.co.kr/view/AKR20261230182300109",
    "s": "연합뉴스"
   }
  ],
  "tech": [
   {
-   "t": "네오위즈 피망, 이용자 5만6926명 개인정보 유출",
-   "u": "https://zdnet.co.kr/view/?no=20261230110318",
+   "t": "감귤 하루 최대 5만박스 낱개 검수…쿠팡, 제주 감귤 판매량 12% 증가",
+   "u": "https://zdnet.co.kr/view/?no=20261231131033",
    "s": "ZDNet"
   },
   {
-   "t": "남부발전, AI 특화 데이터 관리 체계 마련…데이터 중심 AX 본격화",
-   "u": "https://zdnet.co.kr/view/?no=20261230125552",
+   "t": "대규모 해킹 공격 받은 울워스…1월 중 온라인 쇼핑 재개",
+   "u": "https://zdnet.co.kr/view/?no=20261231124344",
    "s": "ZDNet"
   },
   {
-   "t": "덱스터 '플래시백 계림', 한국관광공사 마이스 협약관광지 선정",
-   "u": "https://zdnet.co.kr/view/?no=20261230125243",
+   "t": "CGV, 국내 스크린X 상영관 50개 돌파…동대문에 신규 오픈",
+   "u": "https://zdnet.co.kr/view/?no=20261231130545",
    "s": "ZDNet"
   },
   {
-   "t": "댓츠잇소프트, 새해 첫날 전국 7개 지자체 스탬프투어 동시 개시",
-   "u": "https://zdnet.co.kr/view/?no=20261230094858",
+   "t": "AI가 멋대로 결제/계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+   "u": "https://zdnet.co.kr/view/?no=20261231125628",
    "s": "ZDNet"
   },
   {
-   "t": "2857억원 시도/새올, 오픈소스 등 대체 기술 도입 제약 우려…'안정성 vs 선택권'",
-   "u": "https://zdnet.co.kr/view/?no=20261230115209",
+   "t": "한화에어로, 사격 자동화한 K9A2 개발…다음은 무인 자주포",
+   "u": "https://zdnet.co.kr/view/?no=20261231125229",
    "s": "ZDNet"
   },
   {
-   "t": "네이버/두나무, 기업결합 불허에 \"깊은 유감…글로벌 시장 도전 제한\"",
-   "u": "https://zdnet.co.kr/view/?no=20261230124425",
+   "t": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+   "u": "https://zdnet.co.kr/view/?no=20261231124101",
    "s": "ZDNet"
   },
   {
-   "t": "한국전기안전공사",
-   "u": "https://zdnet.co.kr/view/?no=20261230124239",
+   "t": "AI에 새해 일출 시각 묻고 KTX 예매하는 어르신들",
+   "u": "https://zdnet.co.kr/view/?no=20261231121510",
    "s": "ZDNet"
   },
   {
-   "t": "기후부, 순환경제실/태양광추진단/첨단산업전력공급과 등 신설",
-   "u": "https://zdnet.co.kr/view/?no=20261230120851",
+   "t": "망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정…200억원 간접투자",
+   "u": "https://zdnet.co.kr/view/?no=20261231121320",
    "s": "ZDNet"
   },
   {
-   "t": "2027 콘텐츠 시장의 역설, 인간이 만들었다는 사실이 프리미엄이 될까",
-   "u": "https://zdnet.co.kr/view/?no=20261230095455",
+   "t": "美 캘리포니아, 16세 미만 SNS 맞춤 추천/자동재생 금지",
+   "u": "https://zdnet.co.kr/view/?no=20261231121231",
    "s": "ZDNet"
   },
   {
-   "t": "과기정통부, 고영향 AI 신뢰성 검/인증 기준 마련…기업 자율 검증 지원",
-   "u": "https://zdnet.co.kr/view/?no=20261230114332",
+   "t": "자인원 임직원, 재난지역 지도 제작부터 독거노인 도시락 배달까지",
+   "u": "https://zdnet.co.kr/view/?no=20261231121113",
    "s": "ZDNet"
   },
   {
-   "t": "공공기관 상담사, AI 에이전트 이용 반복/장시간 통화 끊을 수 있어",
-   "u": "https://zdnet.co.kr/view/?no=20261230113339",
+   "t": "구글 인앱결제 수수료 인하에 게임사 반발…\"과거 피해부터 배상해야\"",
+   "u": "https://zdnet.co.kr/view/?no=20261231105132",
    "s": "ZDNet"
   },
   {
-   "t": "탄소매트/온수매트 전자파, 인체 허용치 크게 밑돌아",
-   "u": "https://zdnet.co.kr/view/?no=20261230113541",
+   "t": "잘나가던 AI도 2주 만에 점유율 반토막…짧아진 AI 전성기",
+   "u": "https://zdnet.co.kr/view/?no=20261231115727",
    "s": "ZDNet"
   },
   {
-   "t": "새해 공공용 주파수 34건 공급...군 무인체계/해상 인명구조 지원",
-   "u": "https://zdnet.co.kr/view/?no=20261230112739",
+   "t": "조현준 효성 회장 \"AI, 악착같이 질문하고 파고들어야\"",
+   "u": "https://zdnet.co.kr/view/?no=20261231120355",
    "s": "ZDNet"
   },
   {
-   "t": "공정위, 네이버파이낸셜/두나무 기업결합 불허…\"시장 1위 사업자로 독과점 우려\"",
-   "u": "https://zdnet.co.kr/view/?no=20261230110307",
+   "t": "기아, 미국서 텔루라이드/쏘울 9만 2940대 리콜",
+   "u": "https://zdnet.co.kr/view/?no=20261231114026",
    "s": "ZDNet"
   },
   {
-   "t": "래블업, 디퓨전 언어 모델 '미르' 공개…코드 생성 속도 3.4배 향상",
-   "u": "https://zdnet.co.kr/view/?no=20261230114958",
+   "t": "\"새해엔 이런 인재가 뽑힌다\"...AI 활용 능력 갖춘 실전형 인재 주목",
+   "u": "https://zdnet.co.kr/view/?no=20261230130226",
    "s": "ZDNet"
   }
  ],
  "memeNews": [
+  {
+   "t": "오늘의 뉴스클리핑과 영상/캠페인 트렌드",
+   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%98%81%ec%83%81-%ec%ba%a0%ed%8e%98%ec%9d%b8-%ed%8a%b8%eb%a0%8c%eb%93%9c-168/",
+   "s": "고구마팜"
+  },
+  {
+   "t": "올해의 마지막 유행까지 놓치지 마세요! 12월 인기 릴스 12가지",
+   "u": "https://gogumafarm.kr/%ec%98%ac%ed%95%b4%ec%9d%98-%eb%a7%88%ec%a7%80%eb%a7%89-%ec%9c%a0%ed%96%89%ea%b9%8c%ec%a7%80-%eb%86%93%ec%b9%98%ec%a7%80-%eb%a7%88%ec%84%b8%ec%9a%94-12%ec%9b%94-%ec%9d%b8%ea%b8%b0-%eb%a6%b4%ec%8a%a4/",
+   "s": "고구마팜"
+  },
   {
    "t": "오늘의 뉴스클리핑과 유튜브 트렌드",
    "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%ed%8a%b8%eb%a0%8c%eb%93%9c-184/",
@@ -274,16 +363,6 @@
   {
    "t": "오늘의 뉴스클리핑과 커머스 트렌드",
    "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%bb%a4%eb%a8%b8%ec%8a%a4-%ed%8a%b8%eb%a0%8c%eb%93%9c-172/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "오늘의 뉴스클리핑과 영상/캠페인 트렌드",
-   "u": "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%98%81%ec%83%81-%ec%ba%a0%ed%8e%98%ec%9d%b8-%ed%8a%b8%eb%a0%8c%eb%93%9c-167/",
-   "s": "고구마팜"
-  },
-  {
-   "t": "2026년 밈 정리 ‘딸깍’&#8230; 올해를 접수한 밈 총결산!",
-   "u": "https://gogumafarm.kr/2026%eb%85%84-%eb%b0%88-%ec%a0%95%eb%a6%ac-%eb%94%b8%ea%b9%8d-%ec%98%ac%ed%95%b4%eb%a5%bc-%ec%a0%91%ec%88%98%ed%95%9c-%eb%b0%88-%ec%b4%9d%ea%b2%b0%ec%82%b0/",
    "s": "고구마팜"
   }
  ]
